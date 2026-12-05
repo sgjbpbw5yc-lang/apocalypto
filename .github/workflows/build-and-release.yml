@@ -1,0 +1,54 @@
+name: Build and Release Apocalypto Stack
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: python3 -m pip install --upgrade pip pillow
+
+      - name: Validate stack JSONs and assets
+        run: python3 tools/validate_stack.py
+
+      - name: Pack dual-filter LibGDX atlases
+        run: python3 tools/pack_atlases.py
+
+      - name: Build deterministic mod ZIPs
+        run: python3 tools/build_zips.py
+
+      - name: Publish rolling GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || 'latest' }}
+          name: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || 'Latest Apocalypto Build' }}
+          files: dist/*.zip
+          fail_on_unmatched_files: true
+
+      - name: Stage GitHub Pages zip directory
+        run: |
+          mkdir -p pages_out/zips
+          cp dist/*.zip pages_out/zips/
+          touch pages_out/.nojekyll
+
+      - name: Deploy to GitHub Pages (direct 200 OK URLs for iOS)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./pages_out
