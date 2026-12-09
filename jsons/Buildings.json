@@ -1,0 +1,132 @@
+[
+  {
+    "name": "Plano Piloto Rationing",
+    "isNationalWonder": true,
+    "uniqueTo": "Planalto Central",
+    "cost": 25,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Only available <before discovering [Land Remediation]>",
+      "Triggers a [Apoc_Planalto_Rationing] event"
+    ]
+  },
+  {
+    "name": "Cerrado Integration Decree",
+    "isNationalWonder": true,
+    "uniqueTo": "Planalto Central",
+    "requiredTech": "Land Remediation",
+    "cost": 40,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Triggers a [Apoc_Planalto_CerradoIntegration] event"
+    ]
+  },
+  {
+    "name": "Full-Moon Lineup",
+    "isNationalWonder": true,
+    "uniqueTo": "Goa Frequency",
+    "cost": 25,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Only available <if [Chill-Out Dome] is constructed>",
+      "Triggers a [Apoc_Goa_FullMoonLineup] event"
+    ]
+  },
+  {
+    "name": "Perimeter Soundcheck",
+    "isNationalWonder": true,
+    "uniqueTo": "Goa Frequency",
+    "cost": 35,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Only available <starting from the [Rediscovering era]>",
+      "Triggers a [Apoc_Goa_PerimeterSoundcheck] event"
+    ]
+  },
+  {
+    "name": "Overclock Reactor Core",
+    "isNationalWonder": true,
+    "uniqueTo": "Vault-Born",
+    "cost": 25,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Only available <if [Vault 44 Reactor Core] is constructed>",
+      "Triggers a [Apoc_Vault_OverclockReactor] event"
+    ]
+  },
+  {
+    "name": "Surface Telemetry Expedition",
+    "isNationalWonder": true,
+    "uniqueTo": "Vault-Born",
+    "requiredTech": "Engineering",
+    "cost": 35,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Triggers a [Apoc_Vault_SurfaceTelemetry] event"
+    ]
+  },
+  {
+    "name": "Rite of the Palimpsest",
+    "isNationalWonder": true,
+    "uniqueTo": "The Ink-Bound",
+    "cost": 25,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Only available <if [The Flaying Altar] is constructed>",
+      "Triggers a [Apoc_InkBound_RitePalimpsest] event"
+    ]
+  },
+  {
+    "name": "Consecrate the Trophy-Hides",
+    "isNationalWonder": true,
+    "uniqueTo": "The Ink-Bound",
+    "requiredTech": "Steel",
+    "cost": 40,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Triggers a [Apoc_InkBound_TrophyHides] event"
+    ]
+  },
+  {
+    "name": "Hijack Dead Frequencies",
+    "isNationalWonder": true,
+    "uniqueTo": "Echo-9",
+    "cost": 30,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Only available <if [Echo-9 Broadcast Spire] is constructed>",
+      "Triggers a [Apoc_Echo9_HijackFrequencies] event"
+    ]
+  },
+  {
+    "name": "Decrypt Pre-War Archive",
+    "isNationalWonder": true,
+    "uniqueTo": "Echo-9",
+    "requiredTech": "Electronics",
+    "cost": 45,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Triggers a [Apoc_Echo9_DecryptArchive] event"
+    ]
+  }
+]
