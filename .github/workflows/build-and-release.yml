@@ -54,6 +54,8 @@ jobs:
                   paths = [PurePosixPath(n) for n in archive.namelist()]
                   assert paths and all(p.parts[0] == package.stem and ".." not in p.parts for p in paths), package
                   assert len(archive.namelist()) == len(set(archive.namelist())), package
+                  options = [p.as_posix() for p in paths if p.name.lower() == "modoptions.json"]
+                  assert options == [f"{package.stem}/jsons/ModOptions.json"], (package, options)
                   assert any(len(p.parts) > 2 and p.parts[1] == "jsons" for p in paths) or any(p.name == "Atlases.json" for p in paths), package
                   print(f"{package.name}: {len(paths)} files; independent root verified")
           PY

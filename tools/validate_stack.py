@@ -87,16 +87,10 @@ def validate_module(mod: dict, schema_store: dict, exceptions: set[tuple[str, st
         return
 
     mod_options = mod_dir / "jsons" / "ModOptions.json"
-    if not mod_options.exists():
-        mod_options = mod_dir / "ModOptions.json"
-    if not mod_options.exists():
-        errors.append(f"[{mod['id']}] Missing ModOptions.json")
-    else:
-        try:
-            data = load_json(mod_options)
-            validate_against_schema(mod_options, data, schema_store, exceptions, errors, mod["id"])
-        except json.JSONDecodeError as exc:
-            errors.append(f"[{mod['id']}] Invalid ModOptions.json: {exc}")
+    if (mod_dir / "ModOptions.json").exists():
+        errors.append(f"[{mod['id']}] Root ModOptions.json is invalid; only jsons/ModOptions.json is allowed")
+    if not mod_options.is_file():
+        errors.append(f"[{mod['id']}] Missing jsons/ModOptions.json")
 
     jsons_dir = mod_dir / "jsons"
     nations_data = None
