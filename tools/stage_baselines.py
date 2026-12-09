@@ -57,7 +57,19 @@ def build(dep):
     if dep["base_ruleset"] and not options.is_file():
         raise ValueError(f"Missing base ModOptions: {ident}")
     atlas_manifest = stage / "Atlases.json"
-    atlases = json.loads(atlas_manifest.read_text(encoding="utf-8")) if atlas_manifest.exists() else ["game"]
+    atlases = ["game"]
+    if atlas_manifest.exists():
+        raw = atlas_manifest.read_text(encoding="utf-8-sig").strip()
+        try:
+            atlases = json.loads(raw)
+        except json.JSONDecodeError:
+            # LibGDX accepts bare string tokens in these legacy atlas arrays.
+            # Preserve the source file unchanged; accept only simple atlas names.
+            if not re.fullmatch(r"\[\s*[A-Za-z0-9_.-]+(?:\s*,\s*[A-Za-z0-9_.-]+)*\s*\]", raw):
+                raise
+            atlases = [item.strip() for item in raw[1:-1].split(",")]
+    if not isinstance(atlases, list) or not all(isinstance(a, str) and re.fullmatch(r"[A-Za-z0-9_.-]+", a) for a in atlases):
+        raise ValueError(f"Invalid atlas names: {ident}")
     for atlas in atlases:
         if not (stage / f"{atlas}.atlas").is_file() or not (stage / f"{atlas}.png").is_file():
             raise ValueError(f"Missing compiled atlas pair {atlas}: {ident}")
