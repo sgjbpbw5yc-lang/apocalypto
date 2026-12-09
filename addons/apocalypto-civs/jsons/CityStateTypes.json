@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Weapons",
+    "friendBonusUniques": [
+      "Provides [{Military} {Land}] units every ≈[20] turns"
+    ],
+    "allyBonusUniques": [
+      "Provides [{Military} {Land}] units every ≈[17] turns"
+    ],
+    "color": [
+      255,
+      0,
+      0
+    ]
+  }
+]
