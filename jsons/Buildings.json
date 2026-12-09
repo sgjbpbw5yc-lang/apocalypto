@@ -1,0 +1,517 @@
+[
+  {
+    "name": "Superquadra",
+    "uniqueTo": "Planalto Central",
+    "replaces": "Town Hall",
+    "cost": 60,
+    "happiness": 2,
+    "production": 2,
+    "percentStatBonus": {
+      "gold": 10
+    },
+    "uniques": [
+      "[-25]% Culture cost of natural border growth [in this city]",
+      "[-25]% Gold cost of acquiring tiles [in this city]"
+    ],
+    "requiredTech": "Civil Service",
+    "specialistSlots": {
+      "Administrator": 1
+    },
+    "maintenance": 1
+  },
+  {
+    "name": "Universidade Livre do Planalto",
+    "uniqueTo": "Planalto Central",
+    "replaces": "University",
+    "cost": 120,
+    "science": 2,
+    "culture": 1,
+    "happiness": 1,
+    "specialistSlots": {
+      "Scientist": 1
+    },
+    "uniques": [
+      "Only available <in cities with a [Library]>",
+      "[+1 Science] from [Jungle] tiles [in this city]",
+      "[+1 Science] from [Forest] tiles [in this city]",
+      "[+1 Science] from [Sunken Ruins] tiles [in this city]"
+    ],
+    "requiredTech": "Education",
+    "percentStatBonus": {
+      "science": 33
+    },
+    "maintenance": 1
+  },
+  {
+    "name": "Conselho de Seguranca do Planalto",
+    "uniqueTo": "Planalto Central",
+    "cost": 100,
+    "uniques": [
+      "[+15]% Production when constructing [Military] units [in all cities]",
+      "[+15]% Strength <for [Military] units> <when fighting in [Friendly Land] tiles>",
+      "[+1 Happiness] [in all cities] <with a garrison>",
+      "Only available <if [Search for Survivors] is constructed>",
+      "Can only be built <in [Capital] cities>",
+      "Only available <in cities without a [Congresso Nacional]>",
+      "Destroyed when the city is captured"
+    ],
+    "replaces": "Council",
+    "requiredTech": "Civil Service"
+  },
+  {
+    "name": "Congresso Nacional",
+    "uniqueTo": "Planalto Central",
+    "cost": 100,
+    "uniques": [
+      "[-10]% Unhappiness from [Population] [in all cities]",
+      "[+10]% [Gold] [in all cities]",
+      "[+1 Culture, +1 Science] per [4] population [in capital]",
+      "Only available <if [Search for Survivors] is constructed>",
+      "Can only be built <in [Capital] cities>",
+      "Only available <in cities without a [Conselho de Seguranca do Planalto]>",
+      "Destroyed when the city is captured"
+    ],
+    "replaces": "Congress",
+    "requiredTech": "Civil Service"
+  },
+  {
+    "name": "Main Floor",
+    "uniqueTo": "Goa Frequency",
+    "replaces": "Town Hall",
+    "cost": 60,
+    "happiness": 2,
+    "culture": 1,
+    "faith": 1,
+    "uniques": [
+      "[-25]% Culture cost of natural border growth [in this city]",
+      "[-25]% Gold cost of acquiring tiles [in this city]"
+    ],
+    "requiredTech": "Civil Service",
+    "specialistSlots": {
+      "Administrator": 1
+    },
+    "maintenance": 1
+  },
+  {
+    "name": "Chill-Out Dome",
+    "uniqueTo": "Goa Frequency",
+    "replaces": "Monument",
+    "cost": 50,
+    "happiness": 2,
+    "culture": 2,
+    "specialistSlots": {
+      "Administrator": 1
+    },
+    "uniques": []
+  },
+  {
+    "name": "Psy-Academy",
+    "uniqueTo": "Goa Frequency",
+    "replaces": "University",
+    "cost": 120,
+    "science": 2,
+    "culture": 3,
+    "uniques": [
+      "Only available <in cities with a [Library]>",
+      "[+15]% Great Person generation [in this city] <during a Golden Age>",
+      "[+1 Science] from [Jungle] tiles [in this city]",
+      "[+1 Science] from [Forest] tiles [in this city]",
+      "[+1 Science] from [Sunken Ruins] tiles [in this city]"
+    ],
+    "requiredTech": "Education",
+    "percentStatBonus": {
+      "science": 33
+    },
+    "specialistSlots": {
+      "Scientist": 1
+    },
+    "maintenance": 1
+  },
+  {
+    "name": "The Sound System",
+    "uniqueTo": "Goa Frequency",
+    "cost": 100,
+    "uniques": [
+      "[+50]% Golden Age length",
+      "[+2 Happiness] [in capital]",
+      "[+1 Culture] from every specialist [in all cities]",
+      "Only available <if [Search for Survivors] is constructed>",
+      "Can only be built <in [Capital] cities>",
+      "Only available <in cities without a [The Open Circle]>",
+      "Destroyed when the city is captured"
+    ],
+    "replaces": "Council",
+    "requiredTech": "Civil Service"
+  },
+  {
+    "name": "The Open Circle",
+    "uniqueTo": "Goa Frequency",
+    "cost": 100,
+    "uniques": [
+      "[+25]% [Gold] [in all cities]",
+      "[-20]% unhappiness from the number of cities",
+      "Only available <if [Search for Survivors] is constructed>",
+      "Can only be built <in [Capital] cities>",
+      "Only available <in cities without a [The Sound System]>",
+      "Destroyed when the city is captured"
+    ],
+    "replaces": "Congress",
+    "requiredTech": "Civil Service"
+  },
+  {
+    "name": "Sub-Level Access",
+    "uniqueTo": "Vault-Born",
+    "replaces": "Town Hall",
+    "cost": 60,
+    "production": 1,
+    "uniques": [
+      "[-25]% Culture cost of natural border growth [in this city]",
+      "[-25]% Gold cost of acquiring tiles [in this city]"
+    ],
+    "requiredTech": "Civil Service",
+    "cityHealth": 25,
+    "cityStrength": 5,
+    "specialistSlots": {
+      "Administrator": 1
+    },
+    "maintenance": 1
+  },
+  {
+    "name": "Hydroponics Bay",
+    "uniqueTo": "Vault-Born",
+    "replaces": "Food Store",
+    "cost": 25,
+    "food": 1,
+    "science": 1,
+    "uniques": [
+      "[20]% Food is carried over after population increases [in this city]"
+    ]
+  },
+  {
+    "name": "Cryo-Archive",
+    "uniqueTo": "Vault-Born",
+    "replaces": "University",
+    "cost": 120,
+    "science": 3,
+    "percentStatBonus": {
+      "science": 45
+    },
+    "greatPersonPoints": {
+      "Great Scientist": 2
+    },
+    "uniques": [
+      "Only available <in cities with a [Library]>",
+      "[+1 Science] from [Jungle] tiles [in this city]",
+      "[+1 Science] from [Forest] tiles [in this city]",
+      "[+1 Science] from [Sunken Ruins] tiles [in this city]"
+    ],
+    "requiredTech": "Education",
+    "specialistSlots": {
+      "Scientist": 1
+    },
+    "maintenance": 1
+  },
+  {
+    "name": "The Overseer's Protocol",
+    "uniqueTo": "Vault-Born",
+    "cost": 100,
+    "uniques": [
+      "[-15]% growth [in all cities]",
+      "[+25]% [Science] [in capital]",
+      "[+1 Science] from every specialist [in all cities]",
+      "[-20]% Unhappiness from [Specialists] [in all cities]",
+      "Only available <if [Search for Survivors] is constructed>",
+      "Can only be built <in [Capital] cities>",
+      "Only available <in cities without a [The Surface Reclamation Act]>",
+      "Destroyed when the city is captured"
+    ],
+    "replaces": "Council",
+    "requiredTech": "Civil Service"
+  },
+  {
+    "name": "The Surface Reclamation Act",
+    "uniqueTo": "Vault-Born",
+    "cost": 100,
+    "uniques": [
+      "[+25]% Production when constructing [Civilian Convoy] units [in all cities]",
+      "[-20]% unhappiness from the number of cities",
+      "[+15]% growth [in all cities] <in [non-[Capital]] cities>",
+      "[+15]% [Production] [in all cities] <in [non-[Capital]] cities>",
+      "[+1 Science, +1 Production] from [Jungle] tiles [in all cities]",
+      "Only available <if [Search for Survivors] is constructed>",
+      "Can only be built <in [Capital] cities>",
+      "Only available <in cities without a [The Overseer's Protocol]>",
+      "Destroyed when the city is captured"
+    ],
+    "replaces": "Congress",
+    "requiredTech": "Civil Service"
+  },
+  {
+    "name": "Praca dos Tres Poderes",
+    "isWonder": true,
+    "uniqueTo": "Planalto Central",
+    "cost": 0,
+    "culture": 1,
+    "gold": 1,
+    "cityStrength": 3,
+    "cityHealth": 30,
+    "uniques": [
+      "Automatically built in all cities where it is buildable",
+      "Can only be built <in [Capital] cities>",
+      "[+15]% Production when constructing [All] wonders [in this city]"
+    ],
+    "quote": "Out of red dust and concrete curves, a capital rises to anchor the plateau."
+  },
+  {
+    "name": "The Mother Stage",
+    "isWonder": true,
+    "uniqueTo": "Goa Frequency",
+    "cost": 0,
+    "culture": 1,
+    "happiness": 1,
+    "uniques": [
+      "Automatically built in all cities where it is buildable",
+      "Can only be built <in [Capital] cities>",
+      "[+25]% Great Person generation [in this city] <during a Golden Age>",
+      "[+1 Happiness] [in all cities] <during a Golden Age>",
+      "Gain a free [Chill-Out Dome] [in this city]"
+    ],
+    "quote": "Turn up the solar array; the bassline outlasted the old world."
+  },
+  {
+    "name": "Vault 44 Reactor Core",
+    "isWonder": true,
+    "uniqueTo": "Vault-Born",
+    "cost": 0,
+    "science": 1,
+    "production": 1,
+    "cityStrength": 5,
+    "cityHealth": 50,
+    "uniques": [
+      "Automatically built in all cities where it is buildable",
+      "Can only be built <in [Capital] cities>",
+      "Provides [1] [Power]",
+      "[+1 Production] from every specialist [in this city]",
+      "Gain a free [Hydroponics Bay] [in this city]",
+      "Free [Vault Wanderer] appears"
+    ],
+    "quote": "Seal check green. Reactor nominal. Surface reclamation may proceed."
+  },
+  {
+    "name": "Biblioteca Nacional",
+    "replaces": "State Archive",
+    "uniqueTo": "Planalto Central",
+    "isNationalWonder": true,
+    "cost": 125,
+    "culture": 4,
+    "requiredTech": "Record Keeping",
+    "uniques": [
+      "[+1 Science] [in this city] <with [Artifacts]>",
+      "[+1 Science] [in this city] <with [Books]>",
+      "[+1 Science] [in this city] <with [Data]>",
+      "[+1 Science] [in this city] <with [Electronics]>",
+      "[+2 Science] [in this city] <when above [0] [Power]>",
+      "[+10]% [Culture] [in this city]",
+      "Gain a free [Library] [in this city]"
+    ],
+    "quote": "Burn the towers if you must; as long as one law and one verse survive in concrete, the Republic still breathes.",
+    "civilopediaText": [
+      {
+        "text": "Burn the towers if you must; as long as one law and one verse survive in concrete, the Republic still breathes."
+      }
+    ]
+  },
+  {
+    "name": "The Flaying Altar",
+    "uniqueTo": "The Ink-Bound",
+    "isWonder": true,
+    "cost": 1,
+    "faith": 2,
+    "production": 1,
+    "uniques": [
+      "Automatically built in all cities where it is buildable",
+      "Can only be built <in [Capital] cities>",
+      "Gain a free [Shrine] [in this city]",
+      "New [Military] units start with [15] XP [in this city]"
+    ],
+    "quote": "Flesh forgets, paper burns, iron rusts—only the scar remembers.",
+    "civilopediaText": [
+      {
+        "text": "Flesh forgets, paper burns, iron rusts—only the scar remembers."
+      }
+    ]
+  },
+  {
+    "name": "Grafting Charnel",
+    "replaces": "Barracks",
+    "uniqueTo": "The Ink-Bound",
+    "cost": 50,
+    "maintenance": 1,
+    "hurryCostModifier": 25,
+    "faith": 2,
+    "uniques": [
+      "New [Military] units start with [20] XP [in this city]",
+      "[+10]% Production when constructing [Military] units [in this city]",
+      "Destroyed when the city is captured"
+    ]
+  },
+  {
+    "name": "Ossuary Basilica",
+    "replaces": "Monastery",
+    "uniqueTo": "The Ink-Bound",
+    "cost": 80,
+    "faith": 3,
+    "happiness": 1,
+    "requiredTech": "Education",
+    "uniques": [
+      "Only available <in cities with a [Shrine]>",
+      "Only available <when religion is enabled>",
+      "May buy [Land] units with [Faith] for [2] times their normal Production cost"
+    ],
+    "maintenance": 1
+  },
+  {
+    "name": "The Scourge Mandate",
+    "replaces": "Council",
+    "uniqueTo": "The Ink-Bound",
+    "cost": 100,
+    "requiredTech": "Civil Service",
+    "uniques": [
+      "[+15]% Strength <for [Military] units> <when attacking>",
+      "[-20]% maintenance costs <for [Military] units>",
+      "[+2 Faith] from every [Grafting Charnel]",
+      "Only available <if [Search for Survivors] is constructed>",
+      "Can only be built <in [Capital] cities>",
+      "Only available <in cities without a [The Reliquary Creed]>",
+      "Destroyed when the city is captured"
+    ]
+  },
+  {
+    "name": "The Reliquary Creed",
+    "replaces": "Congress",
+    "uniqueTo": "The Ink-Bound",
+    "cost": 100,
+    "requiredTech": "Civil Service",
+    "uniques": [
+      "[+1 Production, +1 Faith] from [Anomaly Reliquary] tiles [in all cities]",
+      "[+20]% Strength <for [Military] units> <when fighting in [Friendly Land] tiles>",
+      "[+2 Happiness] from every [Ossuary Basilica]",
+      "Only available <if [Search for Survivors] is constructed>",
+      "Can only be built <in [Capital] cities>",
+      "Only available <in cities without a [The Scourge Mandate]>",
+      "Destroyed when the city is captured"
+    ]
+  },
+  {
+    "name": "Search for Survivors",
+    "isNationalWonder": true,
+    "cost": 30,
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "uniques": [
+      "[+1] population [in all cities]",
+      "Free [Civilian Convoy] appears"
+    ]
+  },
+  {
+    "name": "Planalto cannot build Prison Camp",
+    "replaces": "Prison Camp",
+    "uniqueTo": "Planalto Central",
+    "requiredTech": "The Wheel",
+    "uniques": [
+      "Unbuildable",
+      "Cannot be purchased",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Echo-9 Broadcast Spire",
+    "uniqueTo": "Echo-9",
+    "isWonder": true,
+    "cost": 1,
+    "production": 1,
+    "uniques": [
+      "Automatically built in all cities where it is buildable",
+      "Can only be built <in [Capital] cities>",
+      "Provides [2] [Power]",
+      "Gain a free [Monument] [in this city]",
+      "Free [Relay Seed-Drone] appears"
+    ],
+    "quote": "Carrier wave stable at 94.2 MHz. All operators deceased. Resuming autonomous broadcast.",
+    "civilopediaText": [
+      {
+        "text": "Carrier wave stable at 94.2 MHz. All operators deceased. Resuming autonomous broadcast."
+      }
+    ]
+  },
+  {
+    "name": "CRT Telemetry Bank",
+    "replaces": "Library",
+    "uniqueTo": "Echo-9",
+    "requiredTech": "Writing",
+    "uniques": [
+      "[+1 Science] per [2] population [in this city]",
+      "[+1 Science] [in this city] <when above [0] [Power]>",
+      "[+2 Science] [in this city] <when above [4] [Power]>",
+      "[-15]% enemy spy effectiveness [in this city]",
+      "[+2 Science] from [Books] tiles [in this city]"
+    ],
+    "hurryCostModifier": 25
+  },
+  {
+    "name": "Ghost-Wave Tower",
+    "replaces": "Broadcast Tower",
+    "uniqueTo": "Echo-9",
+    "requiredTech": "Radio",
+    "culture": 1,
+    "science": 2,
+    "uniques": [
+      "[+10]% [Science] [in this city]",
+      "[+1 Science, +1 Production] [in this city] <with [Data]>",
+      "[+1 Science, +1 Production] [in this city] <with [Encrypted Data]>",
+      "Consumes [1] [Power]"
+    ],
+    "happiness": 1,
+    "maintenance": 2,
+    "specialistSlots": {
+      "Administrator": 1
+    }
+  },
+  {
+    "name": "Protocol Assimilate",
+    "replaces": "Council",
+    "uniqueTo": "Echo-9",
+    "cost": 100,
+    "requiredTech": "Civil Service",
+    "uniques": [
+      "[+15]% Production when constructing [Military] units [in all cities]",
+      "[-20]% maintenance costs <for [Military] units>",
+      "Provides [2] [Power]",
+      "[+1 Production] [in capital] <for every [Owned [Signal Relay Pylon] Tiles]>",
+      "Only available <if [Search for Survivors] is constructed>",
+      "Can only be built <in [Capital] cities>",
+      "Only available <in cities without a [Protocol Broadcast]>",
+      "Destroyed when the city is captured"
+    ]
+  },
+  {
+    "name": "Protocol Broadcast",
+    "replaces": "Congress",
+    "uniqueTo": "Echo-9",
+    "cost": 100,
+    "requiredTech": "Civil Service",
+    "uniques": [
+      "Provides [1] [Data]",
+      "Provides [1] [Encrypted Data]",
+      "[+1 Science] [in capital] <for every [Owned [Signal Relay Pylon] Tiles]>",
+      "[+15]% [Science] [in capital]",
+      "[+15]% Production when constructing [Terraformer Part] units [in all cities]",
+      "Only available <if [Search for Survivors] is constructed>",
+      "Can only be built <in [Capital] cities>",
+      "Only available <in cities without a [Protocol Assimilate]>",
+      "Destroyed when the city is captured"
+    ]
+  }
+]
