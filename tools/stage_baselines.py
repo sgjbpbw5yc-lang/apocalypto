@@ -54,8 +54,16 @@ def build(dep):
     if not (stage / "jsons/Nations.json").is_file():
         raise ValueError(f"Missing Nations.json: {ident}")
     options = stage / "jsons/ModOptions.json"
-    if dep["base_ruleset"] and not options.is_file():
-        raise ValueError(f"Missing base ModOptions: {ident}")
+    if (stage / "ModOptions.json").exists():
+        raise ValueError(f"Invalid root ModOptions: {ident}")
+    if not options.is_file():
+        if dep["base_ruleset"] or ident != "forgotten-factions":
+            raise ValueError(f"Missing ModOptions: {ident}")
+        # Pinned Forgotten Factions has no ModOptions. Explicitly serialize
+        # the engine's default extension ruleset status for distribution.
+        # This does not alter the pinned source or any gameplay definitions.
+        options.write_text(json.dumps({"isBaseRuleset": False}, indent=2) + "\n", encoding="utf-8")
+        print(f"{ident}: added default extension ModOptions to staged package only")
     atlas_manifest = stage / "Atlases.json"
     atlases = ["game"]
     if atlas_manifest.exists():
