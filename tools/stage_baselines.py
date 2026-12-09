@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""Publish pinned, already patched dependencies without modifying or repacking them."""
+import hashlib
+import io
+import json
+import re
+import shutil
+import subprocess
+import tempfile
+import zipfile
+from pathlib import Path, PurePosixPath
+
+ROOT = Path(__file__).resolve().parent.parent
+LOCK = ROOT / "references/dependencies.lock.json"
+DIST = ROOT / "dist"
+STAGE = ROOT / "dist_mods"
+FIXED_TIME = (1980, 1, 1, 0, 0, 0)
+
+def git(cwd, *args):
+    return subprocess.check_output(["git", "-C", str(cwd), *args])
+
+def build(dep):
+    repo, commit = dep["repository"], dep["commit"]
+    name, ident = dep["mod_name"], dep["id"]
+    if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
+        raise ValueError(f"Invalid repository: {repo}")
+    if not re.fullmatch(r"[0-9a-f]{40}", commit):
+        raise ValueError(f"Unpinned dependency: {ident}")
+    with tempfile.TemporaryDirectory() as tmp:
+        git(tmp, "init", "-q")
+        git(tmp, "remote", "add", "origin", f"https://github.com/{repo}.git")
+        git(tmp, "fetch", "--depth=1", "origin", commit)
+        actual = git(tmp, "rev-parse", "FETCH_HEAD").decode().strip()
+        if actual != commit:
+            raise ValueError(f"Commit mismatch: {ident}")
+        data = git(tmp, "archive", "--format=zip", commit)
+    stage = STAGE / f"mod-{ident}"
+    if stage.exists():
+        shutil.rmtree(stage)
+    stage.mkdir(parents=True)
+    with zipfile.ZipFile(io.BytesIO(data)) as source:
+        for entry in source.infolist():
+            p = PurePosixPath(entry.filename)
+            if p.is_absolute() or ".." in p.parts:
+                raise ValueError(f"Unsafe archive path: {p}")
+            # CI configuration is not a game asset; never publish inherited workflows.
+            if entry.is_dir() or p.parts[0] in {".github", ".git"}:
+                continue
+            if (entry.external_attr >> 16) & 0o170000 == 0o120000:
+                raise ValueError(f"Unexpected symlink: {p}")
+            dest = stage.joinpath(*p.parts)
+            dest.parent.mkdir(parents=True, exist_ok=True)
+            dest.write_bytes(source.read(entry))
+    if not (stage / "jsons/Nations.json").is_file():
+        raise ValueError(f"Missing Nations.json: {ident}")
+    options = stage / "jsons/ModOptions.json"
+    if dep["base_ruleset"] and not options.is_file():
+        raise ValueError(f"Missing base ModOptions: {ident}")
+    atlas_manifest = stage / "Atlases.json"
+    atlases = json.loads(atlas_manifest.read_text(encoding="utf-8")) if atlas_manifest.exists() else ["game"]
+    for atlas in atlases:
+        if not (stage / f"{atlas}.atlas").is_file() or not (stage / f"{atlas}.png").is_file():
+            raise ValueError(f"Missing compiled atlas pair {atlas}: {ident}")
+    output = DIST / f"{name}.zip"
+    with zipfile.ZipFile(output, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
+        for file in sorted(stage.rglob("*")):
+            if not file.is_file():
+                continue
+            info = zipfile.ZipInfo(f"{name}/{file.relative_to(stage).as_posix()}", date_time=FIXED_TIME)
+            info.compress_type = zipfile.ZIP_DEFLATED
+            info.external_attr = 0o644 << 16
+            archive.writestr(info, file.read_bytes())
+    with zipfile.ZipFile(output) as archive:
+        if archive.testzip() is not None:
+            raise ValueError(f"Corrupt ZIP: {output}")
+    print(f"{ident}: {commit} -> {output.name} SHA256={hashlib.sha256(output.read_bytes()).hexdigest()}")
+
+def main():
+    DIST.mkdir(exist_ok=True)
+    STAGE.mkdir(exist_ok=True)
+    for dep in json.loads(LOCK.read_text(encoding="utf-8"))["dependencies"]:
+        build(dep)
+
+if __name__ == "__main__":
+    main()

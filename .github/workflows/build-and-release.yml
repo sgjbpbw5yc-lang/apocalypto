@@ -33,7 +33,10 @@ jobs:
       - name: Build deterministic mod ZIPs and stage branch folders
         run: python3 tools/build_zips.py --stage-dirs
 
-      - name: Publish each mod to its own branch (for Unciv URL + Update button)
+      - name: Package pinned patched dependencies without repacking
+        run: python3 tools/stage_baselines.py
+
+      - name: Publish each mod to its own branch (inspection and distribution source)
         run: |
           WORKSPACE_DIR="$PWD"
           for dir in dist_mods/mod-*; do

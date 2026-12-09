@@ -40,7 +40,7 @@ def build_mod(mod: dict, stage_dirs: bool = False) -> Path:
 
     with zipfile.ZipFile(out_path, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as zf:
         for file_path in files:
-            arcname = file_path.relative_to(mod_dir).as_posix()
+            arcname = f"{out_path.stem}/{file_path.relative_to(mod_dir).as_posix()}"
             info = zipfile.ZipInfo(filename=arcname, date_time=FIXED_TIME)
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
