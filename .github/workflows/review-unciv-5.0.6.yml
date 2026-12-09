@@ -1,0 +1,58 @@
+name: Unciv 5.0.6 review (no release)
+on:
+  push:
+    branches: ["review/unciv-5.0.6"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  engine:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: yairm210/Unciv
+          ref: 40335c99896927593a87f0556fadd7628a3c417e
+          path: _unciv
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Stage pinned rulesets and candidate without modifying source repositories
+        run: bash tools/review_engine_5_0_6.sh
+      - name: Run actual 5.0.6 engine tests
+        working-directory: _unciv
+        run: |
+          unset ANDROID_HOME ANDROID_SDK_ROOT
+          chmod +x gradlew
+          ./gradlew --no-daemon :tests:test --tests com.unciv.apocalypto.ApocalyptoReviewTest
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: unciv-5.0.6-engine-test-results
+          path: _unciv/tests/build/test-results/test/
+          if-no-files-found: warn
+  references:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: yairm210/Unciv
+          ref: 40335c99896927593a87f0556fadd7628a3c417e
+          path: _unciv
+          persist-credentials: false
+      - name: Collect and check version-pinned official references
+        run: python3 tools/prepare_unciv_5_0_6_references.py _unciv
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unciv-5.0.6-reference-snapshot
+          path: review-reference/
+          if-no-files-found: error
