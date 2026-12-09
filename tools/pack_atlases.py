@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-'''Pack raw PNG sprites into LibGDX dual-filter atlases (TileSets Nearest + game Linear).'''
+"""Pack raw PNG sprites into LibGDX dual-filter atlases (TileSets Nearest + game Linear)."""
 
 import json
 import sys
@@ -12,7 +12,7 @@ PADDING = 2
 
 
 def pack_shelf(images: list[tuple[str, Path]], max_w: int, max_h: int):
-    '''Simple shelf packer returning list of pages: [(page_w, page_h, placements)].'''
+    """Simple shelf packer returning list of pages: [(page_w, page_h, placements)]."""
     loaded = []
     for region_name, path in images:
         im = Image.open(path).convert("RGBA")

@@ -1,0 +1,174 @@
+[
+	{
+        "name": "Administrator",
+        "unitNames": [
+			"Mister Hades",
+			"Auntie Entity",
+			"People Eater",
+			"Lordoss"
+		]
+    },
+	{
+        "name": "Sage",
+        "unitNames": [
+			"Historyman"
+		]
+    },
+	{
+        "name": "Prophet", //Ignis
+        "unitNames": [
+			"Immortan Joe"
+		]
+    },
+	{
+        "name": "Scientist",
+        "unitNames": [
+			"Professor Senku",
+			"Doctor Light",
+			"Doctor Wily",
+			"Milo Thatch",
+			"Emmett Brown",
+			"Dr. Clawbonny",
+			"McGuyver",
+			"Mordin Solus",
+			"Impey Barbicane",
+			"Katerina Donlan",
+			"Percy de Rolo",
+			"Dr. Venture"
+		]
+    },
+	{
+        "name": "Merchant",
+        "unitNames": [
+			"Crazy Hassan",
+			"Morshu",
+			"Dryden Fassa",
+			"Oliveira de Figueroa",
+			"Ponyets",
+			"Tycho Nestoris",
+			"Renon",
+			"Anna",
+			"Recce",
+			"Gustav"
+		]
+    },
+	{
+        "name": "Smuggler", //Deadrock
+        "unitNames": [
+			"Han the Loner",
+			"Cal Lando",
+			"Yuri Ismaylov",
+			"Dutch",
+			"Koko Hekmatyar",
+			"Basil Basarov",
+			"Destro",
+			"Comrade Death",
+			"Lawson",
+			"La Grenouille",
+			"Marcus Kincaid"
+		]
+    },
+	{
+        "name": "Slaver", //Legion
+        "unitNames": [
+			"Max Boa",
+			"Niko Bellic",
+			"The Dollmaker",
+			"Ketil",
+			"Limbo",
+			"Mr. Wil"
+		]
+    },
+	{
+        "name": "Engineer",
+        "unitNames": [
+			"Biotic Mechanic"
+		]
+    },
+	{
+        "name": "General",
+        "unitNames": [
+			"Eternal Jim",
+			"Fingersnipper",
+			"Dementius",
+			"Duke Enormous",
+			"Maximilian the Angry"
+		]
+    },
+	{
+        "name": "Mad Scientist", //Hexlock
+        "unitNames": [
+			"Doctor Ivo Botnik",
+			"Entrapta",
+			"Otto Octavious",
+			"Kyoma Hououin",
+			"Thaddeus Bodog Sivana",
+			"Professor Rotwang",
+			"Agatha Heterodyne",
+			"Herbert West",
+			"Daisuke Serizawa",
+			"Anton Bartok",
+			"Bondrewd"
+		]
+    },
+	{
+        "name": "Gangboss", //Deadrock
+        "unitNames": [
+			"Octoboss",
+			"Kingpin"
+		]
+    },
+	{
+        "name": "Bugler", //Ignis
+        "unitNames": [
+			"The Doofman",
+			"Eddie the Head",
+			"Vic Rattlehead",
+			"Facebones",
+			"Murray",
+			"Vulturus",
+			"Snaggletooth",
+			"Knarrenheinz"
+		]
+    },
+	{
+        "name": "Upyr", //Prok
+        "unitNames": [
+			"Likhoradka",
+			"Bies",
+			"Koschey",
+			"Yaga",
+			"Samodiva",
+			"Vladimir",
+			"Nyavka"
+		]
+    },
+	{
+        "name": "Khan", //Hunnu
+        "unitNames": [
+			"Kaidu",
+			"Khabul",
+			"Genghis",
+			"Tolui",
+			"Ögedei",
+			"Kublai",
+			"Temur",
+			"Batu",
+			"Uzbeg",
+			"Chagatai",
+			"Bogd"
+		]
+    },
+	{
+        "name": "Farmer",
+        "unitNames": [
+			"Elder MacDonald"
+		]
+    },
+	{
+		"name": "Ranger",
+		"unitNames": [
+			"Walker"
+		]
+	}
+]

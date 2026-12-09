@@ -1,0 +1,278 @@
+[
+  {
+    "name": "District Slot I",
+    "cost": 1,
+    "uniques": [
+      "Automatically built in all cities where it is buildable",
+      "Requires at least [8] population",
+      "Provides [1] [Districts]",
+      "Unsellable",
+      "Never destroyed when the city is captured",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "District Slot II",
+    "cost": 1,
+    "uniques": [
+      "Automatically built in all cities where it is buildable",
+      "Requires at least [14] population",
+      "Provides [1] [Districts]",
+      "Unsellable",
+      "Never destroyed when the city is captured",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "District Slot III",
+    "cost": 1,
+    "uniques": [
+      "Automatically built in all cities where it is buildable",
+      "Requires at least [20] population",
+      "Provides [1] [Districts]",
+      "Unsellable",
+      "Never destroyed when the city is captured",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "District Slot IV",
+    "cost": 1,
+    "uniques": [
+      "Automatically built in all cities where it is buildable",
+      "Requires at least [28] population",
+      "Provides [1] [Districts]",
+      "Unsellable",
+      "Never destroyed when the city is captured",
+      "Will not be displayed in Civilopedia"
+    ]
+  },
+  {
+    "name": "Relay Lab",
+    "cost": 70,
+    "maintenance": 1,
+    "requiredTech": "Record Keeping",
+    "requiredResource": "Districts",
+    "greatPersonPoints": {
+      "Great Scientist": 1
+    },
+    "uniques": [
+      "Creates a [Relay Lab Site] improvement on a specific tile",
+      "Unsellable",
+      "Cannot be purchased",
+      "Never destroyed when the city is captured"
+    ]
+  },
+  {
+    "name": "Telemetry Wing",
+    "cost": 120,
+    "maintenance": 1,
+    "requiredTech": "Electronics",
+    "requiredBuilding": "Relay Lab",
+    "specialistSlots": {
+      "Scientist": 1
+    },
+    "greatPersonPoints": {
+      "Great Scientist": 1
+    },
+    "uniques": [
+      "Consumes [1] [Power]",
+      "[+2 Science] from [Relay Lab Site] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Salvage Foundry",
+    "cost": 70,
+    "maintenance": 1,
+    "requiredTech": "Machinery",
+    "requiredResource": "Districts",
+    "greatPersonPoints": {
+      "Great Engineer": 1
+    },
+    "uniques": [
+      "Creates a [Salvage Foundry Site] improvement on a specific tile",
+      "Unsellable",
+      "Cannot be purchased",
+      "Never destroyed when the city is captured"
+    ]
+  },
+  {
+    "name": "Automated Assembly Bay",
+    "cost": 130,
+    "maintenance": 1,
+    "requiredTech": "Manufacturing",
+    "requiredBuilding": "Salvage Foundry",
+    "specialistSlots": {
+      "Engineer": 1
+    },
+    "greatPersonPoints": {
+      "Great Engineer": 1
+    },
+    "uniques": [
+      "Consumes [1] [Power]",
+      "[+2 Production] from [Salvage Foundry Site] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Barter Exchange",
+    "cost": 70,
+    "maintenance": 0,
+    "requiredTech": "Currency",
+    "requiredResource": "Districts",
+    "greatPersonPoints": {
+      "Great Merchant": 1
+    },
+    "uniques": [
+      "Creates a [Barter Exchange Site] improvement on a specific tile",
+      "Unsellable",
+      "Cannot be purchased",
+      "Never destroyed when the city is captured"
+    ]
+  },
+  {
+    "name": "Caravan Clearinghouse",
+    "cost": 120,
+    "maintenance": 1,
+    "requiredTech": "Railroads",
+    "requiredBuilding": "Barter Exchange",
+    "specialistSlots": {
+      "Merchant": 1
+    },
+    "greatPersonPoints": {
+      "Great Merchant": 1
+    },
+    "uniques": [
+      "[+2 Gold] from [Barter Exchange Site] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Civic Commons",
+    "cost": 80,
+    "maintenance": 1,
+    "requiredTech": "Civil Service",
+    "requiredResource": "Districts",
+    "greatPersonPoints": {
+      "Great Administrator": 1
+    },
+    "uniques": [
+      "Creates a [Civic Commons Site] improvement on a specific tile",
+      "Unsellable",
+      "Cannot be purchased",
+      "Never destroyed when the city is captured"
+    ]
+  },
+  {
+    "name": "Broadcast Amphitheater",
+    "cost": 130,
+    "maintenance": 1,
+    "requiredTech": "Radio",
+    "requiredBuilding": "Civic Commons",
+    "happiness": 1,
+    "specialistSlots": {
+      "Administrator": 1
+    },
+    "greatPersonPoints": {
+      "Great Administrator": 1
+    },
+    "uniques": [
+      "Consumes [1] [Power]",
+      "[+2 Culture] from [Civic Commons Site] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Reclamation Dome",
+    "cost": 70,
+    "maintenance": 1,
+    "requiredTech": "Botany",
+    "requiredResource": "Districts",
+    "greatPersonPoints": {
+      "Great Farmer": 1
+    },
+    "uniques": [
+      "Creates a [Reclamation Dome Site] improvement on a specific tile",
+      "Unsellable",
+      "Cannot be purchased",
+      "Never destroyed when the city is captured"
+    ]
+  },
+  {
+    "name": "Hydroponic Spire",
+    "cost": 120,
+    "maintenance": 1,
+    "requiredTech": "Hydroponics",
+    "requiredBuilding": "Reclamation Dome",
+    "specialistSlots": {
+      "Farmer": 1
+    },
+    "greatPersonPoints": {
+      "Great Farmer": 1
+    },
+    "uniques": [
+      "Consumes [1] [Power]",
+      "[+2 Food] from [Reclamation Dome Site] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Wasteland Sanctuary",
+    "cost": 75,
+    "maintenance": 1,
+    "requiredTech": "Education",
+    "requiredResource": "Districts",
+    "greatPersonPoints": {
+      "Great Sage": 1
+    },
+    "uniques": [
+      "Only available <when religion is enabled>",
+      "Creates a [Wasteland Sanctuary Site] improvement on a specific tile",
+      "Unsellable",
+      "Cannot be purchased",
+      "Never destroyed when the city is captured"
+    ]
+  },
+  {
+    "name": "Reliquary Cloister",
+    "cost": 120,
+    "maintenance": 1,
+    "requiredTech": "Civil Service",
+    "requiredBuilding": "Wasteland Sanctuary",
+    "happiness": 1,
+    "greatPersonPoints": {
+      "Great Sage": 1
+    },
+    "uniques": [
+      "Only available <when religion is enabled>",
+      "[+2 Faith] from [Wasteland Sanctuary Site] tiles [in this city]"
+    ]
+  },
+  {
+    "name": "Bastion Garrison",
+    "cost": 80,
+    "maintenance": 1,
+    "requiredTech": "Hoplology",
+    "requiredResource": "Districts",
+    "greatPersonPoints": {
+      "Great General": 1
+    },
+    "uniques": [
+      "Creates a [Bastion Garrison Site] improvement on a specific tile",
+      "Unsellable",
+      "Cannot be purchased",
+      "Never destroyed when the city is captured"
+    ]
+  },
+  {
+    "name": "Command Bunker",
+    "cost": 135,
+    "maintenance": 1,
+    "requiredTech": "Combined Arms",
+    "requiredBuilding": "Bastion Garrison",
+    "greatPersonPoints": {
+      "Great General": 1
+    },
+    "uniques": [
+      "Consumes [1] [Power]",
+      "New [Military] units start with [15] XP [in this city]",
+      "[+2 Production] from [Bastion Garrison Site] tiles [in this city]"
+    ]
+  }
+]

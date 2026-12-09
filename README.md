@@ -1,19 +1,21 @@
 # apocalypto-stack
 
-Organized source repository for the **Apocalypto** Unciv mod stack (DeCiv 2 base + upstream patches + modular Apocalypto addons).
+Organized, agent-ready source repository for the **Apocalypto** Unciv mod stack (DeCiv 2 base + upstream patches + modular Apocalypto addons).
 
 ## Repository Layout
 
+- `AGENTS.md` / `CLAUDE.md` — Entry-point instructions and constraints for AI coding agents.
 - `stack-manifest.json` — Defines base ruleset, upstream patch modules, addons, and dual-atlas settings.
-- `upstream-patches/` — Your custom JSON/asset patches for `deciv-2`, `outlaws-of-the-wastes`, and `forgotten-factions`.
+- `references/` — Bundled Unciv 4.22.0 JSON Schemas, `mechanics_registry.json`, and authoring guides.
+- `upstream-patches/` — Custom JSON/asset patches for `deciv-2`, `outlaws-of-the-wastes`, and `forgotten-factions`.
 - `addons/` — Modular Apocalypto addons (`jsons/` and raw `Images/`). Compiled atlases are excluded from Git and built automatically.
-- `tools/` — Validation (`validate_stack.py`), LibGDX dual-atlas packing (`pack_atlases.py`), and deterministic zip packaging (`build_zips.py`).
-- `docs/` — Design documents, balance notes, and civilization backlogs.
+- `tools/` — Schema/asset validation (`validate_stack.py`), LibGDX dual-atlas packing (`pack_atlases.py`), and deterministic zip packaging (`build_zips.py`).
+- `docs/` — Stack context, design docs, and balance notes.
 
 ## Local Usage
 
 ```bash
-pip install pillow
+pip install -r requirements.txt
 python3 tools/validate_stack.py
 python3 tools/pack_atlases.py
 python3 tools/build_zips.py

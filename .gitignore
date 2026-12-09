@@ -1,3 +1,4 @@
+dist_mods/
 dist/
 __pycache__/
 *.pyc

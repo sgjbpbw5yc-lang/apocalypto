@@ -1,0 +1,58 @@
+[
+    {
+        "name": "Raiz do Cerrado",
+        "uniques": [
+            "[+20]% Strength <when fighting in [Wasteland] tiles>",
+            "[+20]% Strength <when fighting in [Badlands] tiles>",
+            "[+15]% Strength <when fighting in [Hill] tiles>"
+        ]
+    },
+    {
+        "name": "Sonic Resonance",
+        "uniques": [
+            "[+25]% Strength <when fighting in [Friendly Land] tiles>"
+        ]
+    },
+    {
+        "name": "Blast-Door Guard",
+        "uniques": [
+            "[+25]% Strength <when fighting in [Friendly Land] tiles>",
+            "[+25]% Strength <when fighting in [Hill] tiles>"
+        ]
+    },
+    {
+        "name": "Surface Telemetry",
+        "uniques": [
+            "[+1] Sight",
+            "[+15]% Strength <when fighting in [Rough terrain] tiles>",
+            "[+20]% Strength <vs [Barbarian] units>"
+        ]
+    },
+    {
+        "name": "Stigma-Etched",
+        "uniques": [
+            "Heals [15] damage if it kills a unit",
+            "[+15]% Strength <when below [75] HP>"
+        ]
+    },
+    {
+        "name": "Sub-Bass Momentum",
+        "uniques": [
+            "Can move after attacking",
+            "Earn [25]% of killed [Military] unit's [Strength] as [Culture]"
+        ]
+    },
+    {
+        "name": "Guarda Candanga",
+        "uniques": [
+            "[+20]% Strength <when fighting in [Friendly Land] tiles>",
+            "Earn [50]% of killed [Military] unit's [Strength] as [Culture]"
+        ]
+    },
+    {
+        "name": "Static Carrier",
+        "uniques": [
+            "May capture killed [Military] units <with [20]% chance>"
+        ]
+    }
+]

@@ -1,13 +1,22 @@
 #!/usr/bin/env python3
-'''Validate JSON syntax, ModOptions.json, and LeaderIcons naming across apocalypto-stack.'''
+"""Validate JSON syntax, Unciv 4.22.0 schemas, and LeaderIcons naming across apocalypto-stack."""
 
 import json
 import sys
 from pathlib import Path
 from PIL import Image
 
+try:
+    import jsonschema
+    from jsonschema import Draft7Validator, RefResolver
+    HAS_JSONSCHEMA = True
+except ImportError:
+    HAS_JSONSCHEMA = False
+
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST_PATH = ROOT / "stack-manifest.json"
+SCHEMA_DIR = ROOT / "references" / "schemas" / "unciv-4.22.0"
+EXCEPTIONS_PATH = ROOT / "references" / "schema_exceptions.json"
 
 
 def load_json(path: Path):
@@ -15,18 +24,66 @@ def load_json(path: Path):
         return json.load(f)
 
 
-def validate_module(mod: dict, errors: list[str], warnings: list[str]) -> None:
+def load_exceptions() -> set[tuple[str, str]]:
+    if not EXCEPTIONS_PATH.exists():
+        return set()
+    data = load_json(EXCEPTIONS_PATH)
+    return {
+        (exc["file"], exc["unexpected_property"])
+        for exc in data.get("exceptions", [])
+        if "file" in exc and "unexpected_property" in exc
+    }
+
+
+def build_schema_store() -> dict:
+    store = {}
+    if not SCHEMA_DIR.exists():
+        return store
+    for sf in SCHEMA_DIR.rglob("*.schema.json"):
+        doc = load_json(sf)
+        orig_id = doc.pop("$id", None)
+        store[sf.resolve().as_uri()] = doc
+        if orig_id:
+            store[orig_id] = doc
+    return store
+
+
+def validate_against_schema(json_path: Path, data, schema_store: dict, exceptions: set[tuple[str, str]], errors: list[str], mod_id: str) -> None:
+    if not HAS_JSONSCHEMA:
+        return
+    schema_file = SCHEMA_DIR / f"{json_path.stem}.schema.json"
+    if not schema_file.exists():
+        return
+    schema = dict(load_json(schema_file))
+    schema.pop("$id", None)
+    resolver = RefResolver(base_uri=schema_file.resolve().as_uri(), referrer=schema, store=schema_store)
+    validator = Draft7Validator(schema, resolver=resolver)
+    for err in validator.iter_errors(data):
+        # Skip reviewed official schema exceptions (e.g. Personalities.json denounceWillingness)
+        if err.validator == "additionalProperties":
+            import re
+            found_props = re.findall(r"'([^']+)'", err.message)
+            if found_props and all((json_path.name, prop) in exceptions for prop in found_props):
+                continue
+        loc = "/".join(str(p) for p in err.path) or "<root>"
+        errors.append(f"[{mod_id}] Schema error in {json_path.name} ({loc}): {err.message}")
+
+
+def validate_module(mod: dict, schema_store: dict, exceptions: set[tuple[str, str]], errors: list[str], warnings: list[str]) -> None:
     mod_dir = ROOT / mod["path"]
     if not mod_dir.exists():
         errors.append(f"[{mod['id']}] Directory not found: {mod['path']}")
         return
 
-    mod_options = mod_dir / "ModOptions.json"
+    mod_options = mod_dir / "jsons" / "ModOptions.json"
+    if not mod_options.exists():
+        mod_options = mod_dir / "ModOptions.json"
     if not mod_options.exists():
         errors.append(f"[{mod['id']}] Missing ModOptions.json")
     else:
         try:
-            load_json(mod_options)
+            data = load_json(mod_options)
+            validate_against_schema(mod_options, data, schema_store, exceptions, errors, mod["id"])
         except json.JSONDecodeError as exc:
             errors.append(f"[{mod['id']}] Invalid ModOptions.json: {exc}")
 
@@ -36,16 +93,16 @@ def validate_module(mod: dict, errors: list[str], warnings: list[str]) -> None:
         for json_file in sorted(jsons_dir.rglob("*.json")):
             try:
                 data = load_json(json_file)
+                validate_against_schema(json_file, data, schema_store, exceptions, errors, mod["id"])
                 if json_file.name == "Nations.json":
                     nations_data = data
             except json.JSONDecodeError as exc:
                 errors.append(f"[{mod['id']}] Invalid JSON in {json_file.relative_to(ROOT)}: {exc}")
 
-    # Check LeaderIcons PNGs and case-sensitive leaderName match
     leader_icons_dir = mod_dir / "Images" / "LeaderIcons"
     if leader_icons_dir.exists():
         pngs = {p.stem: p for p in leader_icons_dir.glob("*.png")}
-        for stem, png_path in pngs.items():
+        for _, png_path in pngs.items():
             try:
                 with Image.open(png_path) as im:
                     w, h = im.size
@@ -70,13 +127,18 @@ def main() -> int:
         print("ERROR: stack-manifest.json not found.", file=sys.stderr)
         return 1
 
+    if not HAS_JSONSCHEMA:
+        print("WARN:  jsonschema not installed; running syntax-only checks (pip install jsonschema to enable schema validation).")
+
     manifest = load_json(MANIFEST_PATH)
+    exceptions = load_exceptions()
+    schema_store = build_schema_store() if HAS_JSONSCHEMA else {}
     errors: list[str] = []
     warnings: list[str] = []
 
     modules = [m for m in manifest.get("addons", []) + manifest.get("upstream_patches", []) if m.get("enabled", True)]
     for mod in modules:
-        validate_module(mod, errors, warnings)
+        validate_module(mod, schema_store, exceptions, errors, warnings)
 
     for w in warnings:
         print(f"WARN:  {w}")

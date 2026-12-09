@@ -1,0 +1,13 @@
+{
+  "name": "Global uniques",
+  "uniques": [
+    "Triggers a [Apoc_Global_GridSurge] event <for [Major] Civilizations> <upon turn start> <every [17] turns> <after turn number [20]> <with [30]% chance>",
+    "Triggers a [Apoc_Global_EncryptedCache] event <for [Major] Civilizations> <upon turn start> <every [19] turns> <after turn number [35]> <after discovering [Electronics]> <with [35]% chance>",
+    "Triggers a [Apoc_Global_OutlawWarband] event <for [Major] Civilizations> <upon turn start> <every [13] turns> <after turn number [15]> <before the [Postmodern era]> <with [25]% chance>",
+    "Triggers a [Apoc_Global_WastelandCaravan] event <for [Major] Civilizations> <upon turn start> <every [16] turns> <after turn number [12]> <with [30]% chance>",
+    "Triggers a [Apoc_Global_RadiationSquall] event <for [Major] Civilizations> <upon turn start> <every [23] turns> <after turn number [25]> <with [25]% chance>",
+    "Triggers a [Apoc_Global_OldWorldVault] event <for [Major] Civilizations> <upon turn start> <every [21] turns> <after turn number [30]> <with [25]% chance>",
+    "Triggers a [Apoc_Global_RefugeeColumn] event <for [Major] Civilizations> <upon turn start> <every [18] turns> <after turn number [18]> <with [25]% chance>",
+    "Triggers a [Apoc_Global_BlackMarketArms] event <for [Major] Civilizations> <upon turn start> <every [22] turns> <after turn number [35]> <starting from the [Neofeudal era]> <with [25]% chance>"
+  ]
+}

@@ -1,0 +1,526 @@
+[
+  {
+    "name": "Apoc_Global_GridSurge",
+    "text": "Pre-war substation capacitors along your frontier have surged back online, humming with unstable current.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Tap the live capacitors (-80 Water)",
+        "uniques": [
+          "Only available <when above [79] [Gold]>",
+          "Gain [-80] [Gold]",
+          "Provides [2] [Power] <for [15] turns>",
+          "[+15]% [Production] [in capital] <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Strip the copper and salvage coils",
+        "uniques": [
+          "Gain [60] [Gold]",
+          "Gain [30] [Science]"
+        ]
+      },
+      {
+        "text": "Vent the grid safely for civilian lighting",
+        "uniques": [
+          "[+1 Happiness] [in all cities] <for [10] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Global_EncryptedCache",
+    "text": "Scavengers have unearthed a shielded pre-collapse server rack broadcasting a rolling military cipher.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Crack the rolling cipher (-120 Water)",
+        "uniques": [
+          "Only available <when above [119] [Gold]>",
+          "Gain [-120] [Gold]",
+          "Provides [1] [Encrypted Data] <for [20] turns>",
+          "Gain [80] [Science]"
+        ]
+      },
+      {
+        "text": "Broadcast the open media archive",
+        "uniques": [
+          "Provides [1] [Data] <for [20] turns>",
+          "Gain [60] [Culture]"
+        ]
+      },
+      {
+        "text": "Auction the hardware to caravan brokers",
+        "uniques": [
+          "Gain [140] [Gold]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Global_OutlawWarband",
+    "text": "A heavily armed outlaw convoy is circling your outer supply roads, demanding tribute in clean water.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Pay protection tribute (-75 Water)",
+        "uniques": [
+          "Only available <when above [74] [Gold]>",
+          "Gain [-75] [Gold]",
+          "[+1 Happiness] [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Ambush their flank (Raider rebels!)",
+        "uniques": [
+          "A [Raider] rebels",
+          "[+15]% Strength <for [Military] units> <vs [Barbarian] units> <for [15] turns>",
+          "Gain [50] [Culture]"
+        ]
+      },
+      {
+        "text": "Bribe defectors into your militia (-100 Water)",
+        "uniques": [
+          "Only available <when above [99] [Gold]>",
+          "Gain [-100] [Gold]",
+          "Free [Militia] appears",
+          "[+10]% Production when constructing [Military] units [in all cities] <for [12] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Global_WastelandCaravan",
+    "text": "An armored dust-road barter convoy has arrived at your capital gates with pre-war seed vaults, spare tools, and travelers' tales.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Purchase pre-war seed stocks (-70 Water)",
+        "uniques": [
+          "Only available <when above [69] [Gold]>",
+          "Gain [-70] [Gold]",
+          "[+15]% growth [in all cities] <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Levy heavy transit tolls",
+        "uniques": [
+          "Gain [85] [Gold]",
+          "[-1 Happiness] [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Sponsor their chroniclers and engineers",
+        "uniques": [
+          "Gain [45] [Culture]",
+          "Gain [35] [Science]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Global_RadiationSquall",
+    "text": "High-altitude winds are sweeping radioactive ashfall across your settlements.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Distribute iodine rations and seal filters (-90 Water)",
+        "uniques": [
+          "Only available <when above [89] [Gold]>",
+          "Gain [-90] [Gold]",
+          "[+1 Happiness] [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Sample the isotopic fallout for research",
+        "uniques": [
+          "[-10]% growth [in all cities] <for [10] turns>",
+          "Gain [75] [Science]"
+        ]
+      },
+      {
+        "text": "Order all crews to shelter in place",
+        "uniques": [
+          "[-10]% [Production] [in all cities] <for [8] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Global_OldWorldVault",
+    "text": "Excavation teams have breached a sealed municipal depot untouched since the Collapse.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Recover structural engineering blueprints",
+        "uniques": [
+          "[+15]% Production when constructing [All] buildings [in all cities] <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Open the medical and ration stockpile",
+        "uniques": [
+          "[+1] population in a random city"
+        ]
+      },
+      {
+        "text": "Salvage the pre-war armory",
+        "uniques": [
+          "Provides [2] [Weapons] <for [15] turns>",
+          "[+15]% XP gained from combat <for [Military] units> <for [15] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Global_RefugeeColumn",
+    "text": "A column of displaced survivors from a fallen outer enclave requests sanctuary at your border.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Admit and resettle the families",
+        "uniques": [
+          "[+1] population in a random city",
+          "[-1 Happiness] [in all cities] <for [10] turns>"
+        ]
+      },
+      {
+        "text": "Outfit their laborers as work crews (-60 Water)",
+        "uniques": [
+          "Only available <when above [59] [Gold]>",
+          "Gain [-60] [Gold]",
+          "Free [Worker] appears"
+        ]
+      },
+      {
+        "text": "Grant them water and safe passage",
+        "uniques": [
+          "Gain [40] [Faith]",
+          "Gain [40] [Culture]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Global_BlackMarketArms",
+    "text": "Rogue quartermasters offer off-the-books crates of pre-war ordnance and ammunition reserves.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Buy the ordnance crates (-110 Water)",
+        "uniques": [
+          "Only available <when above [109] [Gold]>",
+          "Gain [-110] [Gold]",
+          "Provides [2] [Weapons] <for [20] turns>",
+          "[+10]% Strength <for [Military] units> <when attacking> <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Confiscate the contraband (Bandit rebels!)",
+        "uniques": [
+          "Gain [90] [Gold]",
+          "A [Bandit] rebels"
+        ]
+      },
+      {
+        "text": "Expel the smugglers and tighten customs",
+        "uniques": [
+          "[+10]% [Gold] [in all cities] <for [12] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Planalto_Rationing",
+    "text": "Before the Cerrado soil can be remediated, outer superquadras strain under shortages. Iracema Nogueira convenes the federal planners to balance survival and civic order.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Enforce Monumental Axis Rationing (-60 Water)",
+        "uniques": [
+          "Only available <when above [59] [Gold]>",
+          "Gain [-60] [Gold]",
+          "[-10]% growth [in all cities] <in [non-[Capital]] cities> <for [15] turns>",
+          "[+25]% [Production] [in capital] <for [15] turns>",
+          "[+3 Happiness] [in all cities] <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Issue Emergency Superquadra Relief",
+        "uniques": [
+          "[-15]% [Gold] [in all cities] <for [15] turns>",
+          "[+2 Happiness] [in all cities] <for [15] turns>",
+          "[+15]% [Production] [in capital] <for [15] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Planalto_CerradoIntegration",
+    "text": "With Land Remediation unlocked, the red plateau blooms again. The National Congress debates how to integrate the reclaimed Cerrado into the federal network.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Mobilize Candango Work Brigades (-100 Water)",
+        "uniques": [
+          "Only available <when above [99] [Gold]>",
+          "Gain [-100] [Gold]",
+          "Free [Pau-de-Arara] appears",
+          "[+1 Food, +1 Production] from [Roca de Pequi] tiles [in all cities] <for [25] turns>"
+        ]
+      },
+      {
+        "text": "Expand Federal Highway Corridors",
+        "uniques": [
+          "[+2 Gold, +2 Production] [in all cities connected to capital] <for [20] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Goa_FullMoonLineup",
+    "text": "The full moon rises over the Chill-Out Dome and travelers converge from across the wastes. DJ Surya prepares the signal for a continent-wide gathering.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Headline the Mother Stage (-80 Water)",
+        "uniques": [
+          "Only available <when above [79] [Gold]>",
+          "Gain [-80] [Gold]",
+          "Instantly gain [250] [Golden Age points]",
+          "[+2 Happiness] [in all cities] <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Drop the Open-Deck Sunrise Set (-50 Culture)",
+        "uniques": [
+          "Only available <when above [49] [Culture]>",
+          "Gain [-50] [Culture]",
+          "Empire enters a [6]-turn Golden Age"
+        ]
+      },
+      {
+        "text": "Host an Acoustic Chill-Out Session",
+        "uniques": [
+          "Instantly gain [120] [Golden Age points]",
+          "[+1 Happiness] [in all cities] <for [10] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Goa_PerimeterSoundcheck",
+    "text": "Hostile scouts have been spotted near the outer speakers. Sound engineers can retune the perimeter rigs into defensive acoustic barriers or mobilize the caravan.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Overdrive Festival Grounds Bass-Walls",
+        "uniques": [
+          "[+25]% Strength <for [Military] units> <when fighting in [Festival Grounds] tiles> <for [15] turns>",
+          "[+15] HP when healing <for [All] units> <in [Friendly Land] tiles> <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Roll Out the Burning Caravan (-100 Water)",
+        "uniques": [
+          "Only available <when above [99] [Gold]>",
+          "Gain [-100] [Gold]",
+          "Free [Burning Caravan] appears",
+          "Free [Pulse-Walker] appears"
+        ]
+      },
+      {
+        "text": "Deploy Perimeter Pulse-Walkers",
+        "uniques": [
+          "Free [Pulse-Walker] appears",
+          "[+10]% Strength <for [All] units> <when fighting in [Friendly Land] tiles> <for [15] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Vault_OverclockReactor",
+    "text": "Vault 44's Reactor Core can safely exceed rated tolerances for a limited cycle, at the cost of thermal stress on residential decks.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Push Reactor Core to 120% Output",
+        "uniques": [
+          "[-2 Happiness] [in all cities] <for [15] turns>",
+          "Provides [2] [Power] <for [15] turns>",
+          "[+25]% [Production] [in capital] <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Divert Coolant to Cryo-Labs",
+        "uniques": [
+          "[-15]% growth [in capital] <for [15] turns>",
+          "[+25]% [Science] [in capital] <for [15] turns>",
+          "Provides [1] [Power] <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Run Conservative Diagnostics",
+        "uniques": [
+          "Gain [50] [Science]",
+          "[+1 Happiness] [in capital] <for [10] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Vault_SurfaceTelemetry",
+    "text": "Chief Engineer Mara Vance authorizes a surface telemetry push to extend Vault 44's sensor net and deploy a G.E.C.K. reclamation unit.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Deploy Full G.E.C.K. Kit & Wanderer Refit (-90 Water)",
+        "uniques": [
+          "Only available <when above [89] [Gold]>",
+          "Gain [-90] [Gold]",
+          "Free [G.E.C.K. Pioneer] appears",
+          "[+20]% Strength <for [Vault Wanderer] units> <for [20] turns>"
+        ]
+      },
+      {
+        "text": "Expand Surface Sensor Mapping",
+        "uniques": [
+          "Free [G.E.C.K. Pioneer] appears",
+          "[+1] Sight <for [Vault Wanderer] units> <for [20] turns>"
+        ]
+      },
+      {
+        "text": "Reinforce Hilltop Blast-Door Garrisons",
+        "uniques": [
+          "[+20]% Strength <for [Land] units> <when fighting in [Hill] tiles> <for [15] turns>",
+          "Gain [60] [Science]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_InkBound_RitePalimpsest",
+    "text": "Fresh tallies from the Gospel of the Graft fill the Flaying Altar. Arch-Scribe Vael prepares the needles for the Rite of the Palimpsest.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Inscribe the Blood-Vellum (-100 Faith)",
+        "uniques": [
+          "Only available <when above [99] [Faith]>",
+          "Gain [-100] [Faith]",
+          "Gain [120] [Culture]",
+          "[+15]% [Culture] [in all cities] <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Anoint the Stigma-Etched (-75 Faith)",
+        "uniques": [
+          "Only available <when above [74] [Faith]>",
+          "Gain [-75] [Faith]",
+          "[+50]% XP gained from combat <for units with [Stigma-Etched]> <for [20] turns>",
+          "[+10] HP when healing <for units with [Stigma-Etched]> <for [20] turns>"
+        ]
+      },
+      {
+        "text": "Hold a Quiet Scriptorium Vigil",
+        "uniques": [
+          "Gain [40] [Faith]",
+          "Gain [40] [Culture]"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_InkBound_TrophyHides",
+    "text": "The Charnel vaults are brimming with consecrated trophy-hides. Arch-Scribe Vael offers a blood-tithe to call forth the Covenant's elite.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Call Forth a Penitent-Warden (Requires Replaceable Parts)",
+        "uniques": [
+          "Only available <after discovering [Replaceable Parts]>",
+          "[-25]% growth [in all cities] <for [15] turns>",
+          "Free [Penitent-Warden] appears",
+          "[+15]% Strength <for [Military] units> <when attacking> <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Dispatch a Scribe-Inquisitor",
+        "uniques": [
+          "[-20]% growth [in all cities] <for [15] turns>",
+          "Free [Scribe-Inquisitor] appears",
+          "[+15]% Strength <for [Military] units> <when attacking> <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Consecrate Banners at the Ossuary",
+        "uniques": [
+          "Gain [80] [Faith]",
+          "[+2 Happiness] [in all cities] <for [15] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Echo9_HijackFrequencies",
+    "text": "Avatar Terminal 9 detects dormant pre-war repeater bands along the horizon. Reallocating fabrication cycles can expand the unmanned relay mesh.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Fabricate a Relay Seed-Drone (-80 Water)",
+        "uniques": [
+          "Only available <when above [79] [Gold]>",
+          "Gain [-80] [Gold]",
+          "[-10]% [Production] [in capital] <for [10] turns>",
+          "Free [Relay Seed-Drone] appears"
+        ]
+      },
+      {
+        "text": "Overdrive Carrier Wave & Deploy EMP Skirmisher",
+        "uniques": [
+          "Free [EMP Skirmisher] appears",
+          "[+1 Science] from [Signal Relay Pylon] tiles [in all cities] <for [20] turns>"
+        ]
+      },
+      {
+        "text": "Harvest Background Static",
+        "uniques": [
+          "Gain [60] [Science]",
+          "Provides [1] [Power] <for [15] turns>"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Apoc_Echo9_DecryptArchive",
+    "text": "Post-Electronics telemetry unlocks a deep pre-war transmission vault. Avatar Terminal 9 calculates optimal decryption pathways for the Ghost-Wave network.",
+    "presentation": "Alert",
+    "choices": [
+      {
+        "text": "Crack the Sovereign Cipher (-140 Water)",
+        "uniques": [
+          "Only available <when above [139] [Gold]>",
+          "Gain [-140] [Gold]",
+          "Provides [1] [Encrypted Data] <for [25] turns>",
+          "[+15]% Production when constructing [All] wonders [in capital] <for [20] turns>"
+        ]
+      },
+      {
+        "text": "Stream Open Pre-War Telemetry (-80 Water)",
+        "uniques": [
+          "Only available <when above [79] [Gold]>",
+          "Gain [-80] [Gold]",
+          "Provides [1] [Data] <for [25] turns>",
+          "[+15]% [Science] [in all cities] <for [15] turns>"
+        ]
+      },
+      {
+        "text": "Index Local Ghost-Wave Buffers",
+        "uniques": [
+          "Gain [120] [Science]",
+          "[+10]% [Science] [in capital] <for [15] turns>"
+        ]
+      }
+    ]
+  }
+]

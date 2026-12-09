@@ -22,16 +22,36 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: python3 -m pip install --upgrade pip pillow
+        run: python3 -m pip install --upgrade pip && pip install -r requirements.txt
 
-      - name: Validate stack JSONs and assets
+      - name: Validate stack JSONs, schemas, and assets
         run: python3 tools/validate_stack.py
 
       - name: Pack dual-filter LibGDX atlases
         run: python3 tools/pack_atlases.py
 
-      - name: Build deterministic mod ZIPs
-        run: python3 tools/build_zips.py
+      - name: Build deterministic mod ZIPs and stage branch folders
+        run: python3 tools/build_zips.py --stage-dirs
+
+      - name: Publish each mod to its own branch (for Unciv URL + Update button)
+        run: |
+          WORKSPACE_DIR="$PWD"
+          for dir in dist_mods/mod-*; do
+            [ -d "$dir" ] || continue
+            BRANCH=$(basename "$dir")
+            TMP_GIT=$(mktemp -d)
+            cp -r "$dir"/. "$TMP_GIT"/
+            cd "$TMP_GIT"
+            git init -q
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git checkout -q -b "$BRANCH"
+            git add -A
+            git commit -q -m "Build $BRANCH from $GITHUB_SHA"
+            git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" "$BRANCH"
+            cd "$WORKSPACE_DIR"
+            rm -rf "$TMP_GIT"
+          done
 
       - name: Publish rolling GitHub Release
         uses: softprops/action-gh-release@v2
@@ -40,15 +60,3 @@ jobs:
           name: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || 'Latest Apocalypto Build' }}
           files: dist/*.zip
           fail_on_unmatched_files: true
-
-      - name: Stage GitHub Pages zip directory
-        run: |
-          mkdir -p pages_out/zips
-          cp dist/*.zip pages_out/zips/
-          touch pages_out/.nojekyll
-
-      - name: Deploy to GitHub Pages (direct 200 OK URLs for iOS)
-        uses: peaceiris/actions-gh-pages@v4
-        with:
-          github_token: ${{ secrets.GITHUB_TOKEN }}
-          publish_dir: ./pages_out

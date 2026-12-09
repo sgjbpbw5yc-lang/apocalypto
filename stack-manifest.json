@@ -1,6 +1,7 @@
 {
   "stack_name": "Apocalypto",
   "base_ruleset": "DeCiv 2",
+  "unciv_schema_version": "4.22.0",
   "atlas_spec": {
     "tilesets": {
       "atlas_name": "TileSets",
@@ -74,7 +75,7 @@
       "id": "apocalypto-lean-armies",
       "path": "addons/apocalypto-lean-armies",
       "output_zip": "Apocalypto-Lean-Armies.zip",
-      "pack_atlases": false,
+      "pack_atlases": true,
       "enabled": true
     },
     {

@@ -1,0 +1,15 @@
+{
+  "isBaseRuleset": false,
+  "author": "Murilo",
+  "topics": [
+    "unciv-mod",
+    "unciv-mod-modsofmods"
+  ],
+  "difficultiesToRemove": [
+    "All"
+  ],
+  "constants": {
+    "unitSupplyPerPopulation": 0.25
+  },
+  "uniques": []
+}
