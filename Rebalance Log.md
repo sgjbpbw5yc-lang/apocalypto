@@ -1,0 +1,326 @@
+Here is a comprehensive list of every change that was made to a unit, building, wonder, policy, belief, etc. in the base scenario (excluding faction unique components and Great Improvements only created by faction unique components, but including city-state unique components):
+
+Tech Changes:
+- Electronics is now required for both Computers and Radar; the latter adjustment prevents players from skipping the Rebuilding era.
+- Biology no longer boosts city growth.
+- Computers no longer boosts Production or Science.
+- Plastics Recycling has been replaced with Re-Utilization and moved to the early Industrial era. The new tech is required for Land Remediation.
+- Four additional techs have been added: Astrogation, Ecotheory, Rewilding, and Stealth.
+- Nuclear Fission has been renamed to Nuclear Power.
+
+City-State General Changes:
+- The identity buildings for the base scenario's City-States (along with the mod's extra City-States that have them) are now standalone buildings instead of Monument replacements and no longer give a free pop. Most of them also no longer provide Food or free units and have had additional stat adjustments.
+- Some of the other unique components for some of the base scenario's City-States have been nerfed with the objective of making those City-States less appealing to conquer.
+
+City-State Quest Changes:
+- All available quests are now weighted with certain CS type being less or more likely to give certain quests.
+- Clear Barbarian Camp can no longer be given. While the bug that prevented quest completion has been fixed, the City-States in DeCiv remain powerful enough to be capable of clearing the camp they ask the player to clear before the player can do so.
+- The duration of Contest Culture/Faith/Technologies is reduced by 20%.
+
+Ruins Changes:
+- The base rate of camp spawns is 2x higher than in the base scenario.
+- Survivor camps cannot award free Workers, Civilian Convoys, or unit upgrades on any difficulty.
+- Each individual ruins bonus is weighted and while a few that also exist in the base scenario have been buffed, several of these bonuses have been made inaccessible during the earliest turns of the game.
+
+Unit Changes:
+- Nuclear weapons can no longer be purchased.
+- Terraformer Part production cost is doubled.
+- Philosophers and Censors (along with their replacements) will now be killed instead of captured if an enemy unit moves onto their tile.
+- Almaty's unique units are now standalone units, and the CS is blocked from building Low Tech units in its UA.
+	- Ancient Armor's strength has been reduced to 50. This gives players a chance to fight back in the early-game against enemy factions who either allied with or conquered Almaty or have the Army Depot in their possession.
+	- Ancient Armor also gains some buffs, however: movement points increased to 5 with another point added when starting its turn in friendly territory, and no combat penalty for attacking across rivers. Also, its Production cost is reduced from 200 to 150.
+	- Salvaged Bomber's ranged strength is reduced to 40.
+	- Salvaged Helicopter's movement points are reduced to 5, its ranged strength is reduced to 40, but its Production cost is reduced from 200 to 150.
+- Naval units no longer have doubled movement in Coast tiles. Early/mid-game naval units (excepting Mariners' replacements) are also no longer able to evade melee attacks.
+- Attack Boats (and the Mariners' replacement) no longer require Factories to build, so they're now properly available at Steam Power instead of being forced to wait until Manufacturing. They can now also spawn as Barbarian units.
+- Machine Guns are now Shooter units with the Personnel modifier, and start with Logistics. However, their Production cost is increased from 150 to 205 and their defense strength is reduced from 50 to 30.
+- Mechanized Workers can now terraform tiles and start with 2 charges. Terrains excluded: Mountain, Permafrost, Swamp, Spring, Rubble, Ruins, Ice.
+- Scouts (and New Star's replacement) now upgrade to Forward Observers instead of Gunmen. Also, Forward Observers cannot be used to capture cities.
+- Tanks can now appear as Barbarian units (the Barbarian version is the Killdozer which is available earlier for them and doesn't spend movement points to pillage).
+- Torpedo Boats' melee and ranged strength have been increased by 10 each due to the addition of a new early-game Ranged Water unit.
+
+Building Changes:
+- Defensive buildings are no longer all automatically unlocked by building Walls and must now be built in order: Hardened Defenses requires Defensive Emplacements, Battery and Bunker require Hardened Defenses, and Active Denial System requires Battery.
+	- Several of them have also been nerfed:
+		- Walls: +50 HP (down from 80)
+		- Armory: Is no longer a defensive building at all
+		- Choke Points: +50 HP (down from 80)
+		- Hardened Defenses: +80 HP (down from 120), but also adds +5 City Strength
+		- Bunker: +100 HP (down from 200)
+		- Arcology Dome: +150 HP (down from 250)
+- Ally with Isolationists is now a National Wonder, addressing an issue where it could still be purchased if Annex Isolationists was built first. Its added yields to the Isolated Island are increased to +3 Water/Science and +2 Culture, and it adds +2 Happiness to the owning city.
+- Nuclear Waste Museum is now a National Wonder, addressing an issue where it could still be purchased if Excavate Nuclear Waste was built first. It also adds 10% Science and Culture to its city, adding incentive to build it, along with an additional +3 Science and +1 Culture to the ancient wonder tile.
+- As in Deciv 2, Listening Posts (and relevant replacements) are now anti-spy buildings with the implementation of Espionage instead of GP boosting buildings. Also, they now unlock at Radio instead of Civil Service.
+- The four Monopoly buildings no longer have a Production malus and instead grant extra stats as follows:
+	- Content Farm (and replacements): +3 Science, but no longer adds Culture
+	- Electronics Production Line: -10% Unhappiness from population in the owning city
+	- Machinery Production Line: +10% Production
+	- Publishing House: +2 Culture
+	- However, they now have a civ-wide limit of 2 each and you cannot have more than one of the four in the same city, and they will shut down when the faction runs out of Power instead of still functioning until falling into negative Power. Content Farms also unlock at Networking and require Data Centers instead of Broadcast Towers.
+- Arcology Dome buffed to +250 City HP and +33% Water, but requires the city to be of size 20 or higher.
+- Government building adjustments:
+	- All Congress variants that reduce Unhappiness have their potency reduced by half.
+	- All Council variants are increased to a minimum production cost of 100.
+- Industry building adjustments:
+	- Alma Air Base/Tank Depot no longer provide resources. However, they give a +50% Production bonus towards their respective unit and spawn a free unit for Almaty. 
+	- Aluminum Smelter no longer adds a Food/Water penalty to Aluminum tiles and restores the commented out +3 Production to the city, and also adds an Engineer slot.
+	- Armament Production Line, Armor Production Line, and Aerospace Facility no longer reduce the city's Production when not building their specific units. However, they now each have a maintenance cost of 3 Water per turn.
+		- Armor Production Line now only adds a 33% Production bonus towards Armor units (that will shut off if the faction runs out of Power) and no longer awards a free Tank upon acquisition; however, building it gives Armor units access to a new promotion improving their defensive abilities.
+	- Automated Factory no longer has an Engineer slot.
+	- Bio Synthesizer is now available at Advanced Materials and provides 2 Oil, but no Aluminum or Uranium. You can have up to 5 now instead of 3, but it costs 1000 Production to build.
+	- Blast Furnace nerfed to +1 Production on Scrap/Metal tiles, but no longer adds Food/Water penalties to them.
+	- Carbon Capture *severely* nerfed; instead of adding Food/Happiness to Grasslands, it adds +1 Production to Tree plantations. Additionally, its maintenance cost is increased by 1 and it consumes Power.
+	- Forge (and replacements) no longer adds Production with Machine Parts access, but gains an Engineer slot and doesn't require worked Scrap/Metal tiles.
+	- Heat Plant is now available later at Plastics, but is buffed to provide 4 Power.
+	- Metal Reprocessor now provides 2 Aluminum.
+	- Nuclear Plant (and replacements) buffed to provide 16 Power.
+	- Oil Plant buffed to provide 8 Power (2 by default, 2 if the owner still has spare Oil, 4 from tech progression) and remove the Food/Water penalty. However, it no longer adds yields to Oil tiles and cannot exist in the same city as a Nuclear Plant.
+	- Oil Refinery no longer adds a Food/Water penalty to Oil tiles, and provides an additional copy of Oil upon researching Advanced Materials. However, it only adds +2 Production instead of +3 to Oil tiles.
+	- Plastics Factory buffed to add +1 Production to Plastics tiles and +2 Production to Oil tiles worked by the city, along with 5% total Production. However, it no longer has an Engineer slot.
+	- Plastics Reprocessor has been removed from the game.
+	- Prison Camp (and replacements) now costs 60 Production (previously 20) and is additionally more expensive to purchase with Water. However, the standard Camps no longer have a Food penalty.
+	- Recycling Plant reworked into Advanced Energy Recycling Plant, which provides double the Power of the original but is moved further back in the tech tree, now unlocking at Energy Weapons.
+	- Stable nerfed to +1 Production on Horses tiles, but no longer adds a Food penalty to them.
+	- Transport Network *severely* nerfed; it now only adds +1 Production to Borough tiles and no additional stats.
+	- Uranium Centrifuge nerfed: you can only have 3 instead of 5 and they have to be in cities with a Nuclear Plant.
+	- Work Camp (and Slaver faction replacements) also nerfed: percentage boost to Production reduced by 5%, Engineer slot removed, extra Production from having surplus Slaves removed, *and* it also reduces Local Happiness by 2.
+- Food/Growth building adjustments:
+	- Ranches can now be built with improved Horses tiles in the city radius and they add +1 Food to those tiles.
+	- Hospitals (and relevant replacements), Medical Labs, and Organ Labs have had their minor Science penalty removed (a penalty they shouldn't have had in the first place), but also no longer gain stats from having Harvested Organs. The replacements for the evil factions no longer have reduced food preservation effects. Hospitals also *ignore* the difficulty update that shuts down their food preservation effect when the faction falls into negative Power.
+- Water building adjustments:
+	- Market (and replacements) have a Merchant slot moved to Water Storage, but those that didn't have a base Water yield on the building itself gain 1 Water in compensation.
+	- Water Plant gains a Merchant slot and +2 Water.
+	- Greywater Treatment Plant loses the Production penalties, but also loses its single point of Food yield and one point of base Water yield.
+	- Rainwater Purifier adds an additional +15% to the city's total Water yields, making it more useful than it originally was. However, it no longer has a Merchant slot.
+- Science building adjustments:
+	- Library (and replacements) add +2 Science to Books tiles instead of +1 Science, +1 Culture.
+	- University (and replacements) add +2 Science instead of +1 while the faction has access to Power.
+	- Public School (and replacements) no longer add Culture and count every 2 population instead of every 3 for their scaling Science boost.
+	- Data Center severely nerfed; it only adds +5 Science instead of +50% to the city's total Science yields (Hexlock's replacement adds +8 base instead of +65% total), and no longer adds Culture to Data and Encrypted Data tiles, adding +4 Science instead of +1 to those tiles.
+	- Decryption Center consumes Power in addition to Encrypted Data and adds +2 Science (or +4 as long as the player doesn't run out of Power) instead of +1 Culture.
+- Culture building adjustments:
+	- Museum no longer gives Faith, but adds +1 Culture/Science to worked Artifacts tiles along with +10% total Culture output in the city.
+	- Town Hall now gives +2 Culture as a base yield and no additional Culture with access to Power. It retains the +1 Local Happiness with access to Power.
+	- Broadcast Tower now gives +2 Culture, no Happiness, +10% total Culture instead of +25%, and costs 3 Water per turn in maintenance.
+	- Television Studio now gives +2 Culture/Happiness and costs 2 Water per turn in maintenance.
+
+Wonder Changes
+(Several of these are mostly due to Wonders not obeying their proper behavior - in Unciv, they *can* be rebuilt after razing the city they're in, which should not be possible. However, it is unlikely I will revert most of the nerfs to wonders that were made because of this bug enabling exploits with the old effects.)
+- Wincon wonders, International Trade Center, and Manhattan Project can no longer have their production hurried.
+	- International Trade Center is buffed, however: it adds +5 Water, +50% to the owning city's total Water yields, and +3 Water to city connections.
+	- Biosphere Project's production cost is cut in half; however, it now unlocks much later, at Atmosphere Remediation.
+- Supercollider and AI Project no longer give free Great Scientists. However...
+	- Supercollider gets an extra +3 base Science, +1 Great Scientist point, creates an Academy improvement on a tile of the player's choosing upon completion, increases the yields of Academies by +4 Science and +2 Water, and adds +2 Science to all active Scientists. But it now consumes 8 units of Power instead of 1.
+	- AI Project gets an extra +5 base Science, +2 extra copies of Encrypted Data, boosts Production speed of Terraformer Parts by 150% (previously 15%), gives +15% combat strength to Purge Robots as well as Automated units, and no longer sets off a global alert upon completion. But it now consumes 5 units of Power instead of 2.
+- The three "conquer Almaty" wonders (Salvage Bomber, Salvage Helicopter, Salvage Tank Depot) are now more expensive to build, but they add +3 Production instead of reducing the city's Production by that amount.
+- Most of the world/national wonders tied to specific Ancient Wonders can now be built if the Ancient Wonder is up to 5 tiles away from the city. There's some that still need to be within 3 tiles of the Ancient Wonder.
+- Salvage Army Depot replaced with Restore Army Depot, which costs 5x more Production (era-based 250 vs. 50), awards an Ancient Armor instead of a Tank (Modern Armor prior to the "increased difficulty" update), adds +25% Production towards Armor units in the owning city, and adds an extra +3 Production to the Army Depot tile.
+- Salvage Space Station nerfed to remove its free Technology, due to the above exploit, which would have allowed players to gain several free Technologies by razing and rebuilding non-capital cities next to its ancient wonder. Instead it adds +4 extra Science, +2 Culture and +2 Production to that wonder's tile along with 20% more Science and 2 Great Scientist Points in the city that owns it.
+- Faust Project adjusted in almost the exact same way due to that same exploit, but without the added Culture points to its ancient wonder; instead it provides 3 additional copies of Uranium. Its Production cost is also increased to the era-default 185 (Standard speed).
+- Open the Vault nerfed to remove its free Great Sage due to that same exploit, but adds +2 Science and an extra +1 Culture/Faith to the Vault of Records tile. The free Sage will be restored once World Wonders start obeying their proper behavior.
+- Mining Operation buffed to add an extra Production point to the Mining Pit and 15% total Production to the city that owns it.
+- Pit of Sacrifice nerfed to remove its free Pantheon Effect due to that same exploit along with adding a minor Food penalty (-1 to the Mining Pit tile instead of +1), but to compensate, it gives 25% more Faith to that city. This nerf will be reverted once World Wonders start obeying their proper behavior.
+- The Last Paradise buffed to add +3 Culture/Happiness to the Oasis instead of +1, along with 10% more Water to the city that owns it, and +1 Food, Water, Culture and Happiness to Artificial Oases once those become available.
+- Distribute Soft Drinks and Fist of God have been removed from the game.
+- Annex Isolationists adjusted as follows:
+	- +5 Production to the Isolated Island tile instead of +5 Water
+	- 2 Weapons/Slaves provided instead of 1
+	- -1 Culture penalty to the Isolated Island tile moved to the wonder itself
+	- Happiness penalty increased to -2
+	- +1 population upon completion
+- Produce Soft Drinks buffed to add +2 extra Culture and Happiness to the Soft Drinks Factory tile.
+- Salvage Graveyard buffed to add an extra +1 Production/Science to the Ship Graveyard tiles, an extra copy of Oil and an extra free Patrol Boat.
+- Turbine Hall buffed to add +2 Production/Water and +1 Science to the Hydroelectric Dam tile, an extra 4 Power upon discovering Computers, and an extra +20% Production to the owning city.
+- Heavy Equipment's production cost reduced to 150 (was previously a much, much too high 400) and the project is buffed to award 2 free Workers and add +3 Production to the city it's built in.
+- Domestic Electrification's production cost reduced to a flat 150, no longer scaling upward based on the number of owned cities (among wonders that had their production cost set too high, this was by far the worst offender, at an obscenely high *400 base + 50 extra per owned city*). However, it no longer works nearly as well for tall factions; it now adds a flat +1 Culture to the capital and an additional +1 Culture/Happiness to all cities connected to the capital while the faction has Power, instead of a potential +8 Happiness to the capital.
+- Public Broadcast's production cost increased to 500 (was previously a much, much too low 100) and it now requires every non-puppeted city you control to have a Broadcast Tower, not just the city it's built in. However, it also adds +3 Culture to the city it's built in.
+- Broadcast Network now requires every city to have a Television Studio, instead of only needing one in the city it's built in. Its Production cost is reduced to 400 base + 30 per owned city.
+- National College and Grand Monastery's base production cost reduced to 125 + 30 extra per owned city (were previously much, much too high, at 300/400 respectively).
+- Medical Network now requires a Hospital in every city instead of a minimum of 4 cities, and its base production cost is reduced to 150 (was previously 400) + 30 extra per owned city.
+- Public Works Administration only awards one Golden Age now instead of a potential permanent Golden Age. It also loses its one measly Science point, but adds an extra Production point to all cities that are connected to the capital. Prior to this nerf, it was inarguably the most overpowered wonder in the base scenario. However, like many other National Wonders its Production cost has been reduced, to 150 base + 30 per owned city. (Note: The base scenario has since implemented a much more severe nerf that makes it effectively worthless: a mere +20 Culture per friendship declaration/defensive pact signing - so the PWA is actually *stronger* now in this mod than in the base scenario.)
+- Ground Control Center now costs 300 Production (was originally 920). It along with all faction specific replacements now add Culture instead of Happiness.
+- Media Center is now a normal building instead of a National Wonder and can also be built in cities with worked Books tiles, adding +2 Culture to those tiles. It also adds an Administrator slot instead of Great Administrator Points.
+- Organ Lab no longer provides Harvested Organs (which effectively makes that luxury exclusive to Deadrock Clan). Instead it adds +2 Food, +1 Happiness to every Hospital.
+- Fusion Reactor's cost has been reduced and its effects are drastically buffed: it now doubles the owning faction's Power supply and adds +8 Production, +25% Production to all cities. However, the capital must own a Nuclear Plant.
+
+Policy Changes:
+- The policy tree has been overhauled, borrowing heavily from Rekmod with some thematic deviations to make it feel a bit more like a BNW-style expansion.
+	- Two new policy trees, Rediscovery and Legacy, have been added. The first unlocks in the Rediscovering era, the second in the Industrial era.
+	- Growth bonuses in general are *severely* nerfed, denying an absurd advantage that going Adaptation-Constitution once provided.
+	- Adaptation:
+		- Castle Doctrine no longer adds +25% city strength to defensive buildings (this bonus has been moved to the Homeland Defense Initiative national wonder), but receives part of the old finisher bonus and gives free Walls in your first 4 cities. It also adds +1 Happiness per 10 population in all of your cities and does not require a garrison for this bonus.
+		- Differential Rationing's bonus was moved all the way back to Eudaimonia in the Legacy policy tree and it now receives Centralization's old effect.
+		- Centralization now requires Castle Doctrine and adds +1 Culture to every specialist in the capital and +15% Production towards building construction in the capital.
+		- Parallel Markets now only requires Centralization.
+		- Planned Economy replaced with Endurance Programme, which adds +25% Water to the Council and +1 of the respective yields to active Farmers, Engineers and Merchants.
+		- The finisher bonus is buffed to a +15% growth bonus and allows purchasing Great Farmers with Faith (moved here from Naturalism's finisher).
+	- Expansionism
+		- The opener is buffed to reduce the Water cost of tile purchases by 25%.
+		- Restorers' old effect has been moved to Reclaimers. It now provides +2 Production in all cities and an additional +5% Production towards buildings.
+		- Reclaimers' old effect was thrown out entirely.
+		- Citizen Militia and Courier Service have been swapped in the tree; the former policy no longer adds Production, but awards a free Worker, while the latter now increases Water yields in all cities by 15% instead of slowing City-State influence degradation.
+	- Sovereignty
+		- The opener bonus loses the Culture from Barbarian kills and gains Doctrine's old Culture per kill bonus against all Military units.
+        - Discipline loses its old effect completely and now boosts unit production by 20%.
+        - Doctrine now starts the war economy earlier than before; the Culture per kill becomes Water per kill, and it adds yields to Barracks and Armories (+1 Production/Water/Culture each).
+        - Autocracy replaced with Security Forces, which swaps the Culture/Happiness yields of the replaced policy (now +2 Culture/+1 Happiness), adds +1 Happiness to Barracks and Armories, and no longer doubles the amount of Slaves possessed.
+        - Military Tradition's bonus of double military unit gift rate from Military CS while allies at war is moved to the finisher bonus and it now gives a 10% Strength bonus to Land units.
+        - Triumph receives the old finisher of reduced upgrade costs and adds +2 Food/Culture to Citadels, Outposts and Crystal Refineries.
+        - The finisher bonus now awards Science per kill (25% of unit's cost), the free Great General that was originally awarded by Discipline, the boosted unit gift rate that was originally provided by Military Tradition, and allows purchasing Great Generals with Faith (moved here from Supremacy's finisher).
+	- Theocracy
+		- Can now be taken alongside Rationalism, and is available at the start of the game.
+		- The opener bonus is buffed to add +1 Culture/Faith to the capital.
+		- Organized Religion buffed to remove the Science penalty from Faith buildings and add a Culture bonus to those buildings instead.
+		- Indulgences buffed to increase the Water bonus from Monasteries to +15% and add +1 Water to each of the main three Faith buildings and +2 Water to Seminaries + replacements (the latter was moved here from the finisher bonus).
+		- Mandate of Heaven, God Emperor, and Holy Scriptures are removed, with the aim of decoupling this policy from Supremacy by making it less warlike.
+		- Divine Mandate replaces Mandate of Heaven, adding +1 Happiness to Faith buildings and reducing the Faith cost of purchases (the latter being moved here from the finisher bonus).
+		- Apotheosis replaces God Emperor, reducing the Culture cost of adopting additional Policies by 10% and triggering an instant Golden Age upon adoption.
+		- Exodus of the Evangelists replaces Holy Scriptures, adding +2 Movement to Religious Units, +4 Faith to the Grand Monastery, and a free Enhancer Belief (moved here from the finisher bonus). However, it cannot be adopted unless the player has founded and enhanced a religion.
+		- The finisher bonus only adds +1 Faith to Seminaries + replacements, but also adds +1 Food and +3 Culture to those improvements, and awards a free Great Sage.
+    - Rationalism
+        - Can now be taken alongside Theocracy.
+		- In general, the tree gives less Science, but is deliberately not as severely nerfed as it is in Rekmod.
+        - The opener bonus loses the extra Science from Research Agreements.
+        - Technocracy is now an entry level policy for the tree and is nerfed to remove the Science bonus to the Council and the Water bonus to world/national wonders.
+		- Skepticism renamed to New Pioneers and buffed to remove the Faith penalty from Science buildings and add +1 Science to those buildings, but it now requires Technocracy.
+		- Sample Analysis now requires Equipment Upgrades and adds +1 Science to Hexlock's Refineries.
+		- Equipment Upgrades loses its old effects and boosts Science building production, making the policy less warlike. This policy will be renamed later to reflect its new effect.
+		- Educated Elite now requires New Pioneers.
+		- Finisher bonus nerfed to lose 1 free tech and disallow purchasing Great Scientists with Faith. However, it also now adds +4 Science and Production to Academies during Golden Ages (along with +4 Science and Culture to the Preservator GI during the same for players who capture a certain City-State or enable a certain other expansion mod).
+	- Constitution
+		- Conceptually this is supposed to be the Freedom analogue, but ended up taking more after Aesthetics, resulting in an overpowered, unfocused mess. This tree receives some of the most severe nerfs.
+		- The tree no longer boosts growth at all.
+		- The opener bonus now only boosts the generation rate of Great Administrators (moved here from Legislative Process) and is increased to a 33% faster generation rate. The old opener bonus is now the opener bonus for the new Legacy ideology.
+		- Civil Society also loses its Unhappiness reduction from specialists (this is moved to Eudaimonia in the new Legacy ideology tree), and instead increases City Strength by 25% and halves the construction time of Culture buildings.
+		- Protected Speech's old effect of +1 Culture per 3 population in your cities has been thrown out because it was giving way too much Culture. It now adds +1 Culture to five of the Culture buildings: Town Hall, Broadcast Tower, Television Studio, and the mod-exclusive Sociopolitical Institute and Alternet Cafe buildings.
+		- Public Good's old effect has been thrown out; it now adds +1 Water/Science to Water Storage units, Hospitals, Town Halls, and Broadcast Towers.
+		- Legislative Process loses the +1 Happiness per 5 population bonus and is reduced to 20% extra Great Administrator generation (in accordance with other trees only boosting their respective Great Person by 20% instead of 25%), but awards a free Great Administrator to compensate.
+		- Voting Rights loses the 25% Strength penalty while the empire is unhappy.
+		- The finisher bonus boosting the yields of Great Improvements was moved to the new Legacy ideology's finisher bonus (and is set to +5 of the respective primary yield for each Great Improvement there or +5 total for GIs with split yields to match Rekmod). The new added yields to Great Improvements from this policy are fixed at +2 Science/Culture.
+	- Supremacy
+		- The opener no longer gives free upkeep to units.
+		- Militarism renamed to Mobilization; Water cost discount for unit purchase reduced to 25%, but it also grants a 25% discount on unit maintenance.
+		- Police State no longer gives +3 Happiness to Prison Camps; instead it adds +3 Production to those buildings and Work Camps. Town Halls no longer gain Happiness; Field Offices now gain +1 Happiness instead. Annexed and puppeted cities no longer have a Food malus. The construction speed of Listening Posts and Field Offices is increased by 50%.
+		- Spoils of War now provides double Slaves instead of Autocracy.
+		- The finisher bonus now adds +2 Production/Water and +1 Culture to every owned city while you have Slaves and +4 of the respective primary yield to each "evil" Great Improvement (Crystal Refinery, Narcotics farm, Oracle, Outpost, Prison farm). However, the combat bonus is reduced to 15%, but it no longer has an expiration date.
+	- Monopoly
+		- The opener bonus is adjusted to increase the bonus to Great Merchant generation to 33%, add +1 Culture to Markets, and remove the added percentage Water yield to the Council.
+		- The tree no longer adds extra Water to Factories or Work Camps aside from Privatization retaining its +2 to the former.
+		- Mass Consumption's old effect has been thrown out; it instead adds +25% more gifted resources from City-States and retains +2 Happiness from luxuries after trading away the last owned copy.
+		- Venture Capital adds +2 Water to the four main Water buildings instead of reducing item purchase cost (this was moved to Privatization).
+		- Privatization's stat penalties were removed. It is no longer a game-breaking policy thanks to the Hazard Pay nerf.
+		- Entrepreneurship loses the extra GM generation and receives the reduced road maintenance which was part of Privatization + a buffed building maintenance cost reduction moved from the finisher bonus, and adds +2 Science to the main four Water buildings.
+		- Corporate Personhood now requires Entrepreneurship in addition to Privatization.
+		- The finisher bonus adds further yields to Moisture traps, Water pumps, Narcotics farms, Settlements and Wasteland Stations (+1 Water/Food for the first two, +2 Water/Science/Culture for Narcotics farms and Settlements, +2 Water/Food/Production for Wasteland Stations), but loses the tile purchase discount. It also awards a free Great Merchant.
+	- Collectivism
+		- The opener is adjusted to remove the percentage Production bonus to all cities and increase the bonus to Great Engineer generation to 33%. Additionally, it now unlocks access to a new mercenary unit.
+		- Re-Education loses the Culture penalties but also loses the Happiness bonuses; it instead adds +1 Production/Science to Factories, Prison Camps and Work Camps.
+		- Nationalization is replaced with Expropriation, which reduces Water costs of purchasing settlers and tiles to aid mid-game expansion (the old policy's effect was moved to the Workers' Facility in a nerfed form).
+		- Political Officers now requires Re-Education and boosts unit production instead of unit/city strength. Aircraft are excluded from the bonus.
+		- Shared Vision now requires both Re-Education and Expropriation and loses the previous Production/maintenance cost reduction bonuses but adds 5% Production to every Factory and 15% Production to the Council.
+		- Workers' Union no longer adds flat Production to your cities.
+		- The finisher bonus is buffed to add +2 Science to every owned city and award a free Great Engineer.
+	- Naturalism
+		- The opener is buffed to add +2 Food/Culture to all cities instead of +1 and a +20% bonus to Great Farmer generation.
+		- Emissions Standards removes the Production penalty to Coal Plants and adds +2 Production to Carbon Capture and Smart Grid buildings, along with Solar collector and Wind farm improvements.
+		- Physiolatry loses the Science penalty and Food yields, but gains Culture yields.
+		- Ecodefense is adjusted to make this ideology *more* warlike; it now unlocks access to a new Eco-Terrorist unit who only exists to commit war crimes and provides 3 of them for free.
+		- Harmony now adds +15% Culture to Protected Areas and gives a 20% discount on Faith purchases, along with adding +2 Culture/Faith in cities with 2+ active specialists.
+		- Conservation buffs Farmer specialists to return +2 Water and adds +10% Water to Rainwater Purifiers.
+		- The finisher bonus loses the Faith purchase on Great Farmers (which was moved to Adaptation's finisher) but awards 2 of them for free, and now adds a 10% Production boost towards building the Utopia Project (moved here from Bionics Complete).
+	- Mechanization
+		- All of the Food/Growth maluses and population cullings have been removed.
+		- The opener is adjusted to add +2 Production/Happiness in all cities and lose the Science boost/Culture penalty.
+		- Urbanization loses the scaling Science yields.
+		- Automation now adds +2 each of Production and Science to Factories and Automated Factories, but does not add Happiness.
+		- Logistics renamed to Integrated Attack Logistics and loses the minor healing bonus and Unit Supply bonus, but adds 50% Production to Automated units.
+		- Digitization no longer adds Faith to Data/Decryption Centers. It now adds +2 Culture/Happiness to those buildings.
+		- The finisher awards a free Great Engineer and Scientist and increases the Production bonuses to 25%.
+	- Bionics
+		- The opener is now +1 Science per 4 population instead of a flat +2 Science per city.
+		- Weather Engineering now adds +2 Water to Moisture traps, along with +2 Production to Solar collectors and Wind farms, making it much more useful.
+		- Eugenics's Unhappiness reduction and +2 Faith from having +2 active Specialists is replaced with +2 Happiness from having 2+ active Specialists. The Strength bonus to Personnel units is increased to 25% and it adds +25 starting XP to Personnel units.
+		- Cybernetics loses the weak +1 Production per 10 population and adds 25% Production towards Military units. Additionally, the old effect of letting Personnel units retain full strength while wounded has been moved to a new "AI Implant" promotion granted by this tenet that also adds additional unit healing and 10% extra Strength when attacking.
+		- Transhumanism adds +12 Happiness and no longer reduces Faith purchase costs.
+		- The finisher bonus now awards a free Great General and Great Scientist instead of letting the player choose any one free Great Person, and adds a Production bonus towards the Biosphere Project and Terraformer Parts, along with the Colony Ship Project and Colony Ship Parts for players pursuing a Colonization Victory.
+
+Belief Changes:
+- General
+	- Certain belief categories now prohibit the player from selecting more than one of that type of belief. This currently applies to:
+		- Follower Beliefs that add Food yields of +2 or higher (Gardens being exempt from this restriction)
+		- "Worship" Beliefs - those that enable purchasing special Faith buildings (Divinity Schools, Gardens, etc.)
+		- Enhancer Beliefs that increase religious pressure
+- Pantheons
+	- Terrain based Pantheons and Strength of the Earth are limited to only add yields to tiles that are in the first and second rings of workable tiles for cities following that religion. However, Strength of the Earth doesn't apply this restriction to Manufactories.
+	- Pantheons that added Happiness to Natural tiles, or yields to specific Ancient Wonders, no longer do so.
+	- Faith Healers is moved to Follower, only grants +10 HP of healing to units adjacent to the city, but grants a new "Healing Hands" promotion to Personnel units (boosts healing for adjacent units by +10 HP) and adds +2 Faith to Hospitals.
+	- Fertility Rites buffed to add +1 Food/Faith to Food Stores (and replacements).
+	- God of Commerce adds +2 Water instead of +2 Science, and adds +1 Faith to Markets, making it an actually useful Pantheon.
+	- God of Love nerfed to remove the additional +1 Faith/Happiness in cities of size 8 or more.
+	- Home and Hearth buffed to count every 5 population in capital cities for its secondary bonus.
+	- Religious Settlements buffed to +25% expansion rate and grants a +25% Production bonus towards Civilian units.
+	- Sacred Waters moved to Follower and buffed to add yields to Greywater Treatment Plant (+1 Water/Faith) and Hydroponic Farming (+1 Food/Faith) buildings.
+	- Sacrificial Fire buffed to add +10% Production towards Land Military units.
+	- Strength of the Earth no longer adds Production to any tiles.
+	- Works of Genius no longer adds Faith to Great Improvements; instead it increases GP generation by 25% and adds +2 Science, +1 Faith to cities with an active specialist.
+- Founder
+	- Primacy has been made **inaccessible** until such time as a fitting new effect for this belief to help bolster CS relations becomes possible. Its current effect still exists in-game, but has been merged with Religious Unity.
+- Follower
+	- Art of War moved to Enhancer and locked behind Exodus of the Evangelists. It no longer has an expiration date, but only allows purchasing land units; furthermore, unlike all other Faith purchases, the cost of purchase - which now starts at a flat 200 on Standard speed - increases with era. It also cannot be adopted if the player adopted a Worship Building belief.
+	- Blessing of Peace moved to Enhancer, locked behind Exodus of the Evangelists, and adjusted to +20% growth and +2 Food to Barracks while at peace.
+	- Feast of Flesh adjusted to add +2 Food, +1 Happiness to Ranches.
+	- Happiness in Faith adjusted to add +2 Production, +1 Culture/Happiness to Monasteries.
+	- Hymns of Praise moved to Pantheon and buffed to also add +2 Water to Shrines.
+	- Labor of Love nerfed to a cap of +10% extra Production.
+	- Obey the Elders buffed to also add +2 Food to cities with an active specialist.
+	- Public Prayer buffed to +2 Faith per Town Hall.
+- Enhancer
+	- Enhancer beliefs that add passive religious pressure to cities can no longer be selected after adopting Exodus of the Evangelists.
+	- Funeral Rites no longer generates Culture upon expending Great People, but now adds +2 Faith to all Great Improvements.
+	- Illuminated Order's Faith discount on religious units moved to Philosophic Debates/Thought Control in a reduced amount (-25% vs. original -30%); it is now a Founder Belief that awards +50 Culture whenever a city converts to your religion for the first time.
+	- Itinerant Preachers and Religious Texts have been made **inaccessible.**
+	- Missionary Zeal renamed to Philosophic Debates. Both it and Path of the Sage give their respective unit access to a promotion that gives an extra spread religion charge and lets them ignore terrain cost.
+
+Specialist Changes:
+- Administrators are adjusted to +3 Culture while active and no longer give Happiness.
+
+Promotion Changes:
+- Forage was the second worst offender of OP promotions, and the nerfs are appropriately severe: it awards 67% less Science per kill and no longer gives extra XP or unit healing on kill. Instead it adds minor healing bonuses in Rubble/Ruins tiles.
+- Skirmish was the worst offender of all, making ranged units far too strong; it is now exclusive to Scout units instead of Shooter units, and the evasion rate is reduced to 50%. Shooter units receive access to Forage to compensate.
+- Precision and Suppression now list Forage instead of Skirmish as a prerequisite.
+- Suppression nerfed to 25% bonus against Melee units.
+- Hazard Pay was also far too strong, and no longer allows units to move the same turn they're bought.
+- Chemical Weapons was yet another overpowered promotion, and its combat bonuses have been cut in half.
+- The Reconnaissance promotion line was also too powerful to tolerate:
+	- Level 1 no longer gives bonus XP from combat.
+	- Level 2's old effect has been thrown out.
+	- Level 3 has been split in two, with the anti-Siege and ZoC promotions becoming the new Level 2 and leaving Level 3 with just +1 Movement.
+- Shock, Loose Formation, and Pursuit are no longer available for Scrapper units. Pursuit is now available for Armor units but is nerfed to remove the unit healing on kill.
+- Bombardment has been split into separate promotions for Ranged Water and Bomber units, with two more tiers added for Bomber units, and it along with Siege are removed from the Fighter promotion list.
+- Targeting is one of the few promotions that is buffed, now giving a 33% bonus against Water units.
+- Survivalism has been removed from the promotion list for Armor, Helicopter, and all Water and Air units.
+- Sentry has been removed from the promotion list for Shooter and Helicopter units, and its promotion requirements have been adjusted to address an error in the promotion tree.
+- Evasive Maneuvers requires the second tier Fighter/Bomber promotions.
+- Operational Range requires the third tier Fighter/Bomber promotions.
+- Air Repair no longer lists Interception/Siege III, Sortie or Evasive Maneuvers as requisite promotions; the unit *must* obtain the Logistics promotion before it can obtain this one.
+- Logistics no longer lists Evasive Maneuvers or Operational Range as requisite promotions, but lists Aerial Bombardment III as one.
+
+Tile Improvement Changes:
+- Artificial oases are now available at Land Remediation and can be built on Desert Swamps (gaining an additional +1 Food, +3 Water if built on those tiles). However, the Water they award enemy factions for pillaging them is doubled.
+- Barbarian camps award ruins bonuses. This one is what gives the mod its name.
+- City centers will now always have a minimum of +2 Production regardless of what terrain/resources they're built on.
+- Food sources and Great Improvements (excluding the Artificial oasis) no longer gain extra Food (or reduce/eliminate a tile's Water yields) from being built atop fresh water tiles.
+- Grasslands are severely nerfed to curtail their absurd adjacency bonuses; they now only gain +1 Culture from having any adjacent Nature preserves, or +1 Production from having any adjacent Terrace farms.
+- Moisture traps gain +1 Water at Atmosphere Remediation.
+- Solar collectors take less time to build (10 turns on Standard speed) and gain +1 Production at Atmosphere Remediation.
+- Terrace farms buffed to add +2 base Food with another +1 from having at least 1 adjacent Grasslands.
+- Tree plantations can now be built on Hills and Swamps with the appropriate techs. Desert and Permafrost tiles are still off-limits. Their second +1 Food/Production gain is unlocked one tech earlier, at Atmosphere Remediation.
+- Water pumps buffed by +2 Water (4 base instead of 3, +2 instead of +1 at Decontamination).
+- Wind farms gain +1 Production at Plastics and another +1 at Atmosphere Remediation; if built on water they gain another +1 at Ocean Remediation.
+- Most of the Great Improvements have been buffed:
+	- Academies now gain +3 Science instead of +2 from the relevant techs.
+	- Manufactories now start at +4 Production and scale to an absurd +12 from tech progression, along with +2 Food/Science.
+	- Outposts gain an additional +4 Production with Combined Arms.
+	- Prison farms gain an additional +4 Production with Social Engineering.
+	- Seminaries now start at +4 Faith, increasing to +6 with Education, but no longer provide any Culture on their own.
+	- Settlements have been separated into two GIs. The original Settlement now belongs to Great Administrators, starts at +4 Culture and gains and additional +2 at Civil Service and Social Engineering, +2 Water at Incentivization, but has its Food adjacency bonus capped at +2 and does not generate Science. Great Merchants instead create Supply Complexes which start at +4 Water and gain an additional +2 at Decontamination, Radar, and Incentivization, but do not add any yields for other stats.

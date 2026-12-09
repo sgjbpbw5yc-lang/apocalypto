@@ -1,0 +1,20 @@
+[
+	{
+		"name": "Mounted Ranged",
+		"uniques": ["Cannot intercept [Missile] units", "Cannot intercept [Stealth] units"],
+		"movementType": "Land"
+	},
+	{
+		"name": "Purge Robot",
+		"uniques": ["Cannot intercept [Missile] units", "Cannot intercept [Stealth] units"],
+		"movementType": "Land"
+	},
+	{
+		"name": "Siege Nuke",
+		"movementType": "Land"
+	},
+    {
+		"name": "Atomic Bomber",
+		"movementType": "Air"
+	}
+]
