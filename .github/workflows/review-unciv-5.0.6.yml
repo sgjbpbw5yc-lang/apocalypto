@@ -23,6 +23,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
+      - uses: gradle/actions/setup-gradle@v6.4.1
       - name: Stage pinned rulesets and candidate without modifying source repositories
         run: bash tools/review_engine_5_0_6.sh
       - name: Run actual 5.0.6 engine tests
@@ -50,7 +51,13 @@ jobs:
           path: _unciv
           persist-credentials: false
       - name: Collect and check version-pinned official references
-        run: python3 tools/prepare_unciv_5_0_6_references.py _unciv
+        run: |
+          python3 tools/prepare_unciv_5_0_6_references.py _unciv
+          diff -qr references/schemas/unciv-5.0.6 _unciv/docs/Modders/schemas
+      - name: Validate review addons using pinned schemas
+        run: |
+          python3 -m pip install -r requirements.txt
+          python3 tools/validate_stack.py
       - uses: actions/upload-artifact@v4
         with:
           name: unciv-5.0.6-reference-snapshot

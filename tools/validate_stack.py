@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate JSON syntax, Unciv 4.22.0 schemas, and LeaderIcons naming across apocalypto-stack."""
+"""Validate JSON syntax, version-pinned Unciv schemas, and LeaderIcons naming across apocalypto-stack."""
 
 import json
 import sys
@@ -15,7 +15,8 @@ except ImportError:
 
 ROOT = Path(__file__).resolve().parent.parent
 MANIFEST_PATH = ROOT / "stack-manifest.json"
-SCHEMA_DIR = ROOT / "references" / "schemas" / "unciv-4.22.0"
+SCHEMA_VERSION = json.loads(MANIFEST_PATH.read_text(encoding="utf-8"))["unciv_schema_version"]
+SCHEMA_DIR = ROOT / "references" / "schemas" / f"unciv-{SCHEMA_VERSION}"
 EXCEPTIONS_PATH = ROOT / "references" / "schema_exceptions.json"
 
 
@@ -37,15 +38,22 @@ def load_exceptions() -> set[tuple[str, str]]:
 
 def build_schema_store() -> dict:
     store = {}
-    if not SCHEMA_DIR.exists():
-        return store
+    if not SCHEMA_DIR.is_dir():
+        raise RuntimeError(f"Missing schema directory: {SCHEMA_DIR}")
     for sf in SCHEMA_DIR.rglob("*.schema.json"):
         doc = load_json(sf)
+        Draft7Validator.check_schema(doc)
         orig_id = doc.pop("$id", None)
         store[sf.resolve().as_uri()] = doc
         if orig_id:
             store[orig_id] = doc
+    if not store:
+        raise RuntimeError(f"No schemas found: {SCHEMA_DIR}")
     return store
+
+
+def reject_remote(uri):
+    raise RuntimeError(f"Unresolved offline schema reference: {uri}")
 
 
 def validate_against_schema(json_path: Path, data, schema_store: dict, exceptions: set[tuple[str, str]], errors: list[str], mod_id: str) -> None:
@@ -53,10 +61,12 @@ def validate_against_schema(json_path: Path, data, schema_store: dict, exception
         return
     schema_file = SCHEMA_DIR / f"{json_path.stem}.schema.json"
     if not schema_file.exists():
+        print(f"WARN:  [{mod_id}] No structural schema for {json_path.name}; engine validation required.")
         return
     schema = dict(load_json(schema_file))
     schema.pop("$id", None)
-    resolver = RefResolver(base_uri=schema_file.resolve().as_uri(), referrer=schema, store=schema_store)
+    resolver = RefResolver(base_uri=schema_file.resolve().as_uri(), referrer=schema, store=schema_store,
+                           handlers={"http": reject_remote, "https": reject_remote})
     validator = Draft7Validator(schema, resolver=resolver)
     for err in validator.iter_errors(data):
         # Skip reviewed official schema exceptions (e.g. Personalities.json denounceWillingness)
@@ -64,6 +74,7 @@ def validate_against_schema(json_path: Path, data, schema_store: dict, exception
             import re
             found_props = re.findall(r"'([^']+)'", err.message)
             if found_props and all((json_path.name, prop) in exceptions for prop in found_props):
+                print(f"WARN:  [{mod_id}] Legacy schema exception requires {SCHEMA_VERSION} review: {json_path.name}: {found_props}")
                 continue
         loc = "/".join(str(p) for p in err.path) or "<root>"
         errors.append(f"[{mod_id}] Schema error in {json_path.name} ({loc}): {err.message}")
@@ -128,11 +139,13 @@ def main() -> int:
         return 1
 
     if not HAS_JSONSCHEMA:
-        print("WARN:  jsonschema not installed; running syntax-only checks (pip install jsonschema to enable schema validation).")
+        print("ERROR: jsonschema missing; install requirements.txt", file=sys.stderr)
+        return 1
 
     manifest = load_json(MANIFEST_PATH)
     exceptions = load_exceptions()
-    schema_store = build_schema_store() if HAS_JSONSCHEMA else {}
+    schema_store = build_schema_store()
+    print(f"Using offline Unciv {SCHEMA_VERSION} schemas")
     errors: list[str] = []
     warnings: list[str] = []
 
