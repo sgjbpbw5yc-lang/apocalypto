@@ -91,6 +91,13 @@
       "output_zip": "Apocalypto-Events-Decisions.zip",
       "pack_atlases": false,
       "enabled": true
+    },
+    {
+      "id": "apocalypto-realistic-biomes",
+      "path": "addons/apocalypto-realistic-biomes",
+      "output_zip": "Z-Apocalypto-Realistic-Biomes.zip",
+      "pack_atlases": false,
+      "enabled": true
     }
   ],
   "target_environment": {

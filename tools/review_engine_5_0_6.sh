@@ -28,5 +28,8 @@ for id in civs leader-portraits lean-armies districts events-decisions; do
 done
 mkdir -p "$MODS/Apocalypto-Terrain-Review"
 cp -a "$ROOT/tests/engine/fixtures/terrain-review/jsons" "$MODS/Apocalypto-Terrain-Review/"
+mkdir -p "$MODS/Biomes-v2" "$MODS/Z-Apocalypto-Realistic-Biomes"
+cp -a "$ROOT/references/biomes/uploaded-v2/Z-Apocalypto-Realistic-Biomes/jsons" "$MODS/Biomes-v2/"
+cp -a "$ROOT/addons/apocalypto-realistic-biomes/jsons" "$MODS/Z-Apocalypto-Realistic-Biomes/"
 mkdir -p "$ROOT/_unciv/tests/src/com/unciv/apocalypto"
-cp "$ROOT/tests/engine/ApocalyptoReviewTest.kt" "$ROOT/_unciv/tests/src/com/unciv/apocalypto/"
+cp "$ROOT/tests/engine/"*.kt "$ROOT/_unciv/tests/src/com/unciv/apocalypto/"

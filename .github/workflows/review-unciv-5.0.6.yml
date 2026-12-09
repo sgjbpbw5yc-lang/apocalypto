@@ -31,7 +31,7 @@ jobs:
         run: |
           unset ANDROID_HOME ANDROID_SDK_ROOT
           chmod +x gradlew
-          ./gradlew --no-daemon :tests:test --tests com.unciv.apocalypto.ApocalyptoReviewTest
+          ./gradlew --no-daemon :tests:test --tests 'com.unciv.apocalypto.*'
       - uses: actions/upload-artifact@v4
         if: always()
         with:
