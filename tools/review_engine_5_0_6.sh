@@ -26,5 +26,7 @@ for id in civs leader-portraits lean-armies districts events-decisions; do
     cp "$src/ModOptions.json" "$dst/jsons/ModOptions.json"
   fi
 done
+mkdir -p "$MODS/Apocalypto-Terrain-Review"
+cp -a "$ROOT/tests/engine/fixtures/terrain-review/jsons" "$MODS/Apocalypto-Terrain-Review/"
 mkdir -p "$ROOT/_unciv/tests/src/com/unciv/apocalypto"
 cp "$ROOT/tests/engine/ApocalyptoReviewTest.kt" "$ROOT/_unciv/tests/src/com/unciv/apocalypto/"
