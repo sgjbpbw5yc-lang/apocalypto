@@ -1,0 +1,69 @@
+[
+  {
+    "columnNumber": 17,
+    "era": "New Future era",
+    "techCost": 16000,
+    "buildingCost": 750,
+    "wonderCost": 2000,
+    "techs": [
+      {
+        "name": "Apoc Sustained Research",
+        "row": 4,
+        "prerequisites": [
+          "Astrogation",
+          "Stealth",
+          "Future Materials",
+          "Geo Engineering",
+          "Future Power",
+          "Globalization"
+        ],
+        "uniques": [
+          "Can be continually researched"
+        ],
+        "quote": "Knowledge endures even when the age of invention ends."
+      },
+      {
+        "name": "Apoc Era Boundary",
+        "row": 7,
+        "prerequisites": [
+          "Astrogation",
+          "Stealth",
+          "Future Materials",
+          "Geo Engineering",
+          "Future Power",
+          "Globalization"
+        ],
+        "uniques": [
+          "Unavailable"
+        ],
+        "quote": "The boundary of this age cannot be crossed."
+      }
+    ]
+  },
+  {
+    "columnNumber": 18,
+    "era": "Singularity era",
+    "techCost": 20000,
+    "buildingCost": 750,
+    "wonderCost": 2000,
+    "techs": [
+      {
+        "name": "Future Tech",
+        "row": 5,
+        "prerequisites": [
+          "Geo Engineering",
+          "Future Power",
+          "Future Materials",
+          "Stealth",
+          "Astrogation",
+          "Globalization"
+        ],
+        "uniques": [
+          "Can be continually researched",
+          "Unavailable"
+        ],
+        "quote": "There is nothing like a dream to create the future."
+      }
+    ]
+  }
+]
