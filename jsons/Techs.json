@@ -1,0 +1,171 @@
+[
+  {
+    "columnNumber": 15,
+    "era": "Information era",
+    "techCost": 6400,
+    "buildingCost": 750,
+    "wonderCost": 2000,
+    "techs": [
+      {
+        "name": "Apoc Sustained Research",
+        "row": 4,
+        "prerequisites": [
+          "Human Genome",
+          "Incentivization",
+          "Atmosphere Remediation",
+          "Particle Physics",
+          "Energy Weapons",
+          "Robotics",
+          "Astrogation"
+        ],
+        "uniques": [
+          "Can be continually researched"
+        ],
+        "quote": "Knowledge endures even when the age of invention ends."
+      },
+      {
+        "name": "Apoc Era Boundary",
+        "row": 7,
+        "prerequisites": [
+          "Human Genome",
+          "Incentivization",
+          "Atmosphere Remediation",
+          "Particle Physics",
+          "Energy Weapons",
+          "Robotics",
+          "Astrogation"
+        ],
+        "uniques": [
+          "Unavailable"
+        ],
+        "quote": "The boundary of this age cannot be crossed."
+      }
+    ]
+  },
+  {
+    "columnNumber": 16,
+    "era": "New Future era",
+    "techCost": 12000,
+    "buildingCost": 750,
+    "wonderCost": 2000,
+    "techs": [
+      {
+        "name": "Rewilding",
+        "row": 1,
+        "prerequisites": [
+          "Atmosphere Remediation",
+          "Human Genome"
+        ],
+        "quote": "In wilderness I sense the miracle of life, and behind it our scientific accomplishments fade to trivia.",
+        "uniques": [
+          "Unavailable"
+        ]
+      },
+      {
+        "name": "Stealth",
+        "row": 4,
+        "prerequisites": [
+          "Particle Physics",
+          "Advanced Materials"
+        ],
+        "quote": "Be extremely subtle, even to the point of formlessness, be extremely mysterious, even to the point of soundlessness. Thereby you can be the director of the opponent's fate.",
+        "uniques": [
+          "Unavailable"
+        ]
+      },
+      {
+        "name": "Artificial Intelligence",
+        "row": 6,
+        "prerequisites": [
+          "Robotics"
+        ],
+        "quote": "This is only a foretaste of what is to come, and only the shadow of what is going to be.",
+        "uniques": [
+          "Unavailable"
+        ]
+      },
+      {
+        "name": "Future Materials",
+        "row": 8,
+        "prerequisites": [
+          "Robotics",
+          "Advanced Materials"
+        ],
+        "quote": "You ask, what is our aim? I can answer in one word. It is victory. Victory at all costs - Victory in spite of all terrors - Victory, however long and hard the road may be, for without victory there is no survival.",
+        "uniques": [
+          "Unavailable"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 17,
+    "era": "New Future era",
+    "techCost": 16000,
+    "buildingCost": 750,
+    "wonderCost": 2000,
+    "techs": [
+      {
+        "name": "Geo Engineering",
+        "row": 2,
+        "prerequisites": [
+          "Rewilding"
+        ],
+        "quote": "It always seems impossible until it's done.",
+        "uniques": [
+          "Unavailable"
+        ]
+      },
+      {
+        "name": "Future Power",
+        "row": 4,
+        "prerequisites": [
+          "Particle Physics",
+          "Artificial Intelligence",
+          "Energy Weapons"
+        ],
+        "quote": "I will say this, - though: If it is true that fusion will put unlimited amounts of energy into our hands, then I'm worried. Our record on this score is extremely poor.",
+        "uniques": [
+          "Unavailable"
+        ]
+      },
+      {
+        "name": "Globalization",
+        "row": 10,
+        "prerequisites": [
+          "Incentivization"
+        ],
+        "quote": "All truth passes through three stages. First, it is ridiculed. Second, it is violently opposed. Third, it is accepted as being self-evident.",
+        "uniques": [
+          "Unavailable"
+        ]
+      }
+    ]
+  },
+  {
+    "columnNumber": 18,
+    "era": "Singularity era",
+    "techCost": 20000,
+    "buildingCost": 750,
+    "wonderCost": 2000,
+    "techs": [
+      {
+        "name": "Future Tech",
+        "row": 5,
+        "prerequisites": [
+          "Geo Engineering",
+          "Future Power",
+          "Future Materials",
+          "Stealth",
+          "Astrogation",
+          "Globalization"
+        ],
+        "uniques": [
+          "Can be continually researched",
+          "Unavailable"
+        ],
+        "quote": "There is nothing like a dream to create the future."
+      }
+    ]
+  }
+]
