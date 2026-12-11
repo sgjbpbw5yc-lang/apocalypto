@@ -1,32 +1,7 @@
-# apocalypto-stack
+# Apocalypto Tech Stopper — Industrial era (4.22.5)
 
-Organized, agent-ready source repository for the **Apocalypto** Unciv mod stack (DeCiv 2 base + upstream patches + modular Apocalypto addons).
+Legacy standalone extension, v1.0 candidate. Requires the original patched DeCiv 2 and Outlaws of the Wastes (Forgotten Factions and Apocalypto addons optional). Start a NEW game, choose a starting era at or below the cap, enable all other mods first and this stopper last. Enable exactly one stopper. Do not combine with other technology overrides. Do not update an existing save.
 
-## Repository Layout
+Preserves 51 original allowed technologies; blocks 26 later technologies including Astrogation when applicable. Adds repeatable Apoc Sustained Research after all allowed terminal prerequisites and permanently unavailable Apoc Era Boundary to prevent 4.22.5 TechManager.updateEra from advancing when all available techs are completed. Later columns shift one slot, but costs, prerequisites, and names are retained. Select Domination and/or Time victory if other victory requirements become inaccessible. No art, engine changes, or balance edits. Direct named tech grants and advanced starting units can bypass normal research checks; only use compatible addons and allowed starting eras. Static graph checked, not runtime-tested on iOS.
 
-- `AGENTS.md` / `CLAUDE.md` — Entry-point instructions and constraints for AI coding agents.
-- `stack-manifest.json` — Defines base ruleset, upstream patch modules, addons, and dual-atlas settings.
-- `references/` — Bundled Unciv 4.22.0 JSON Schemas, `mechanics_registry.json`, and authoring guides.
-- `upstream-patches/` — Custom JSON/asset patches for `deciv-2`, `outlaws-of-the-wastes`, and `forgotten-factions`.
-- `addons/` — Modular Apocalypto addons (`jsons/` and raw `Images/`). Compiled atlases are excluded from Git and built automatically.
-- `tools/` — Schema/asset validation (`validate_stack.py`), LibGDX dual-atlas packing (`pack_atlases.py`), and deterministic zip packaging (`build_zips.py`).
-- `docs/` — Stack context, design docs, and balance notes.
-
-## Local Usage
-
-```bash
-pip install -r requirements.txt
-python3 tools/validate_stack.py
-python3 tools/pack_atlases.py
-python3 tools/build_zips.py
-```
-
-Built `.zip` archives are written to `dist/`.
-
-## iOS TestFlight Installation
-
-Push to `main` or tag a release (`v*`) to trigger `.github/workflows/build-and-release.yml`.
-It publishes permanent `.zip` downloads to:
-
-1. **GitHub Releases (rolling `latest`):** `https://github.com/<USER>/<REPO>/releases/latest/download/<ModName>.zip`
-2. **GitHub Pages (direct `200 OK`, no redirect):** `https://<USER>.github.io/<REPO>/zips/<ModName>.zip`
+Sources: DeCiv 2 caa56b0c4c54fdc87974e7298f610f696504a600; Outlaws 403a2970244c2695de808c316eeefca0c9424a80; Unciv tag 4.22.5 TechManager.kt, UniqueType.kt, Ruleset.kt. Inspired by Caballero-Arepa Tech Stopper series; no third-party stopper code copied.
