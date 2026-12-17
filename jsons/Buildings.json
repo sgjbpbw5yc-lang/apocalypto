@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Plano Piloto Rationing",
+    "uniqueTo": "Planalto Central",
+    "cost": 25,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Only available <before discovering [Land Remediation]>",
+      "Triggers a [Apoc_Planalto_Rationing] event",
+      "Limited to [1] per Civilization",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "buildingType": "Building"
+  },
+  {
+    "name": "Cerrado Integration Decree",
+    "uniqueTo": "Planalto Central",
+    "requiredTech": "Land Remediation",
+    "cost": 40,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Triggers a [Apoc_Planalto_CerradoIntegration] event",
+      "Limited to [1] per Civilization",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "buildingType": "Building"
+  },
+  {
+    "name": "Full-Moon Lineup",
+    "uniqueTo": "Goa Frequency",
+    "cost": 25,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Only available <if [Chill-Out Dome] is constructed>",
+      "Triggers a [Apoc_Goa_FullMoonLineup] event",
+      "Limited to [1] per Civilization",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "buildingType": "Building"
+  },
+  {
+    "name": "Perimeter Soundcheck",
+    "uniqueTo": "Goa Frequency",
+    "cost": 35,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Only available <starting from the [Rediscovering era]>",
+      "Triggers a [Apoc_Goa_PerimeterSoundcheck] event",
+      "Limited to [1] per Civilization",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "buildingType": "Building"
+  },
+  {
+    "name": "Overclock Reactor Core",
+    "uniqueTo": "Vault-Born",
+    "cost": 25,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Only available <if [Vault 44 Reactor Core] is constructed>",
+      "Triggers a [Apoc_Vault_OverclockReactor] event",
+      "Limited to [1] per Civilization",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "buildingType": "Building"
+  },
+  {
+    "name": "Surface Telemetry Expedition",
+    "uniqueTo": "Vault-Born",
+    "requiredTech": "Engineering",
+    "cost": 35,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Triggers a [Apoc_Vault_SurfaceTelemetry] event",
+      "Limited to [1] per Civilization",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "buildingType": "Building"
+  },
+  {
+    "name": "Rite of the Palimpsest",
+    "uniqueTo": "The Ink-Bound",
+    "cost": 25,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Only available <if [The Flaying Altar] is constructed>",
+      "Triggers a [Apoc_InkBound_RitePalimpsest] event",
+      "Limited to [1] per Civilization",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "buildingType": "Building"
+  },
+  {
+    "name": "Consecrate the Trophy-Hides",
+    "uniqueTo": "The Ink-Bound",
+    "requiredTech": "Steel",
+    "cost": 40,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Triggers a [Apoc_InkBound_TrophyHides] event",
+      "Limited to [1] per Civilization",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "buildingType": "Building"
+  },
+  {
+    "name": "Hijack Dead Frequencies",
+    "uniqueTo": "Echo-9",
+    "cost": 30,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Only available <if [Echo-9 Broadcast Spire] is constructed>",
+      "Triggers a [Apoc_Echo9_HijackFrequencies] event",
+      "Limited to [1] per Civilization",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "buildingType": "Building"
+  },
+  {
+    "name": "Decrypt Pre-War Archive",
+    "uniqueTo": "Echo-9",
+    "requiredTech": "Electronics",
+    "cost": 45,
+    "maintenance": 0,
+    "uniques": [
+      "Can only be built <in [Capital] cities>",
+      "Unsellable",
+      "Triggers a [Apoc_Echo9_DecryptArchive] event",
+      "Limited to [1] per Civilization",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "buildingType": "Building"
+  }
+]

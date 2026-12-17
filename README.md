@@ -1,32 +1,11 @@
-# apocalypto-stack
+# Apocalypto Hotfix 5.0.7 - Decisions
 
-Organized, agent-ready source repository for the **Apocalypto** Unciv mod stack (DeCiv 2 base + upstream patches + modular Apocalypto addons).
+Version 1.0.0 candidate — temporary, standalone Unciv 5.0.7 extension. Requires Apocalypto Civs and Events & Decisions on the pinned Dec 9 stack. Enable after Events & Decisions. Independent of the Survivors hotfix; enable only if you use Events & Decisions.
 
-## Repository Layout
+10 decision projects; original event references and prerequisites kept. Removes eligibility filter only. Since event-only buildings may have zero AI valuation, this does not guarantee prompt AI construction. No artificial permanent yields or AI balance changes.
 
-- `AGENTS.md` / `CLAUDE.md` — Entry-point instructions and constraints for AI coding agents.
-- `stack-manifest.json` — Defines base ruleset, upstream patch modules, addons, and dual-atlas settings.
-- `references/` — Bundled Unciv 4.22.0 JSON Schemas, `mechanics_registry.json`, and authoring guides.
-- `upstream-patches/` — Custom JSON/asset patches for `deciv-2`, `outlaws-of-the-wastes`, and `forgotten-factions`.
-- `addons/` — Modular Apocalypto addons (`jsons/` and raw `Images/`). Compiled atlases are excluded from Git and built automatically.
-- `tools/` — Schema/asset validation (`validate_stack.py`), LibGDX dual-atlas packing (`pack_atlases.py`), and deterministic zip packaging (`build_zips.py`).
-- `docs/` — Stack context, design docs, and balance notes.
+Start a NEW game with the hotfix enabled. When upstream restores National Wonder AI handling, disable this addon for NEW games; do not assume removing it from an existing save is safe. No modifications to base mods or the 5.0.6 distribution. Do not use with 4.22 or the review engine patch. Do not enable the older review ZIP as well.
 
-## Local Usage
+Native JSON changes: buildingType = Building; original isNationalWonder flag removed; once-per-civilization construction, unsellable, cannot purchase, destroyed on capture, major-only, no puppets. All costs, stats, original uniques and names preserved. Ordinary-building classification necessarily changes wonder filters and wonder-specific bonuses/hurrying. No exact JSON equivalent of National Wonders. Static check only; not runtime-tested. Upstream code: https://github.com/yairm210/Unciv/blob/5.0.7/core/src/com/unciv/logic/automation/city/ConstructionAutomation.kt . Audit: https://github.com/sgjbpbw5yc-lang/apocalypto/tree/review/unciv-5.0.7-national-wonders .
 
-```bash
-pip install -r requirements.txt
-python3 tools/validate_stack.py
-python3 tools/pack_atlases.py
-python3 tools/build_zips.py
-```
-
-Built `.zip` archives are written to `dist/`.
-
-## iOS TestFlight Installation
-
-Push to `main` or tag a release (`v*`) to trigger `.github/workflows/build-and-release.yml`.
-It publishes permanent `.zip` downloads to:
-
-1. **GitHub Releases (rolling `latest`):** `https://github.com/<USER>/<REPO>/releases/latest/download/<ModName>.zip`
-2. **GitHub Pages (direct `200 OK`, no redirect):** `https://<USER>.github.io/<REPO>/zips/<ModName>.zip`
+Pinned distribution source: 2fa1a8138b1236a74c9b0f19b38eaf66e005c2ce. Original upstreams as checked: DeCiv 2 33e28a95ac923d84db4069b0949bd89e36d7f14f (2026-12-06); Outlaws eec961e94251e496f37c07c3b9c4a4262588b4c8 (2026-11-12); Forgotten Factions fe838e3614b498f8be031e9c7910ae297ae543d6 (2026-05-07). No post-5.0.7 changes at those heads. Our forks remain pinned and untouched.
