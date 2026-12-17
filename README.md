@@ -1,32 +1,24 @@
-# apocalypto-stack
+# Unciv 5.0.7 national wonder regression review
 
-Organized, agent-ready source repository for the **Apocalypto** Unciv mod stack (DeCiv 2 base + upstream patches + modular Apocalypto addons).
+Source snapshot: published 2026-12-09 distribution branches (main 2fa1a8138b1236a74c9b0f19b38eaf66e005c2ce). Unciv tags 5.0.6 and 5.0.7. Static audit, not an engine or iOS test. No stable branch changes.
 
-## Repository Layout
+## Findings
+- ConstructionAutomation.addBuildingChoices: 5.0.6 used isWonder; 5.0.7 uses type != BuildingType.Building. National wonders therefore enter the World Wonder population/production exclusion. Below 12 empire population or below empire-average city production the AI cannot consider them. Higher AI weights cannot bypass this continue.
+- getOnetimeUniqueBonuses: the same refactor puts National Wonders into the World Wonder score branch and technology-rank penalty. This is a separate behavior change even above the population threshold. 5.0.6 National Wonders took the ordinary-building branch.
+- 89 effective National Wonder definitions after name replacement and explicit building removals, including 14 Search for Survivors family entries and ten Events & Decisions. Some entries are faction-specific or gated; not all are simultaneously eligible. 50 definitions have a Search for Survivors prerequisite (including inactive faction definitions). Delays propagate to Council/Congress and successor projects.
+- Automatically built starting wonders take CivConstructions.addFreeBuildings -> completeConstruction, not addBuildingChoices. No direct regression there. Capital indicators are also not ordinary queued projects when granted by city initialization.
+- Humans selecting production manually are not subjected to this AI selection filter. Human auto-production uses it too.
+- Decision projects have no base stat yield; trigger events alone are not positively valued by getOnetimeUniqueBonuses. Restoring eligibility does not prove good AI timing, and simply increasing a multiplier on zero is insufficient.
 
-- `AGENTS.md` / `CLAUDE.md` — Entry-point instructions and constraints for AI coding agents.
-- `stack-manifest.json` — Defines base ruleset, upstream patch modules, addons, and dual-atlas settings.
-- `references/` — Bundled Unciv 4.22.0 JSON Schemas, `mechanics_registry.json`, and authoring guides.
-- `upstream-patches/` — Custom JSON/asset patches for `deciv-2`, `outlaws-of-the-wastes`, and `forgotten-factions`.
-- `addons/` — Modular Apocalypto addons (`jsons/` and raw `Images/`). Compiled atlases are excluded from Git and built automatically.
-- `tools/` — Schema/asset validation (`validate_stack.py`), LibGDX dual-atlas packing (`pack_atlases.py`), and deterministic zip packaging (`build_zips.py`).
-- `docs/` — Stack context, design docs, and balance notes.
+## Preferred exact fix (upstream engine)
+Apply engine/5.0.7-national-wonders.patch to the official Unciv 5.0.7 source. It restores the 5.0.6 scope of the two selection checks and one-time valuation branch to World Wonders only, leaving the new BuildingType representation and all construction rules intact. This is a source patch for upstream review, not a mobile mod or modified iOS binary. No changes to World Wonder treatment, costs, capture, UI, or gameplay JSON needed. Source-context and 30-case selection predicate matrix checked; not compiled or executed in engine. No upstream issue or PR submitted.
 
-## Local Usage
+## Optional experimental JSON fallback (survivors only)
+Root jsons/ is an independent extension for the full December 9 Apocalypto stack on 5.0.7. Start new game; enable after DeCiv 2, Outlaws, Forgotten Factions and Apocalypto Civs. The 14 effective Search for Survivors definitions are converted to ordinary Buildings; preserve every original field except classification and append native guards for once-per-civ construction, sale, purchase, capture, major civilizations, and puppets. All original costs, yields, rewards, replacement links and tech gates retained. No auto-grant. This is a review candidate, NOT a complete semantic replacement for National Wonders: filters, wonder production modifiers, hurry/purchase interactions and other type-dependent behavior may differ. Do not enable with the exact engine fix; do not enable on existing saves or 4.22. Do not combine with other Buildings.json overrides loaded afterward. Other national wonders and ten decision projects deliberately unchanged; no balance redesign. No release on main.
 
-```bash
-pip install -r requirements.txt
-python3 tools/validate_stack.py
-python3 tools/pack_atlases.py
-python3 tools/build_zips.py
-```
+## Required runtime validation before adoption
+1. Compare 5.0.6, stock 5.0.7, and 5.0.7 with workaround or engine fix using the same map seeds, King, same factions, new saves, at least 3 seeds and multiple AI civs. Track first-turn availability, first Search for Survivors start/completion, first Council/Congress completion, capital population, city count at turns 25/50/75, first decision start/completion, and missed windows. Include a low-production capital in multi-city empire, pop 11/12 boundary, world wonder control, and human auto/manual production.
+2. Validate merged ruleset; confirm equivalent-name prerequisites resolve, no duplicate queue or built copy across cities, purchase/sale prohibited, puppets/city-states excluded, capture removes the building, reconstruction after loss behaves like national wonders. Verify existing starting wonder grants are unchanged and inspect wonder-type production modifiers.
+3. Do not promote workaround until tests establish acceptable balance. Exact upstream patch preferred.
 
-Built `.zip` archives are written to `dist/`.
-
-## iOS TestFlight Installation
-
-Push to `main` or tag a release (`v*`) to trigger `.github/workflows/build-and-release.yml`.
-It publishes permanent `.zip` downloads to:
-
-1. **GitHub Releases (rolling `latest`):** `https://github.com/<USER>/<REPO>/releases/latest/download/<ModName>.zip`
-2. **GitHub Pages (direct `200 OK`, no redirect):** `https://<USER>.github.io/<REPO>/zips/<ModName>.zip`
+Sources: https://github.com/yairm210/Unciv/compare/5.0.6...5.0.7 ; https://github.com/yairm210/Unciv/blob/5.0.7/core/src/com/unciv/logic/automation/city/ConstructionAutomation.kt ; https://github.com/yairm210/Unciv/blob/5.0.7/core/src/com/unciv/logic/civilization/CivConstructions.kt ; original mod distribution branches listed in README.

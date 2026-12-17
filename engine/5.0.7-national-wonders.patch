@@ -1,0 +1,24 @@
+diff --git a/core/src/com/unciv/logic/automation/city/ConstructionAutomation.kt b/core/src/com/unciv/logic/automation/city/ConstructionAutomation.kt
+--- a/core/src/com/unciv/logic/automation/city/ConstructionAutomation.kt
++++ b/core/src/com/unciv/logic/automation/city/ConstructionAutomation.kt
+@@ -263,9 +263,9 @@
+     private fun addBuildingChoices() {
+         val cityBaseline = computeCityBaseline()
+         for (building in buildings.filterBuildable()) {
+-            if (building.type != BuildingType.Building && city.isPuppet) continue
++            if (building.type == BuildingType.Wonder && city.isPuppet) continue
+             // We shouldn't try to build wonders in undeveloped cities and empires
+-            if (building.type != BuildingType.Building && (!cityIsOverAverageProduction || civInfo.cities.sumOf { it.population.population } < 12)) continue
++            if (building.type == BuildingType.Wonder && (!cityIsOverAverageProduction || civInfo.cities.sumOf { it.population.population } < 12)) continue
+             addChoice(relativeCostEffectiveness, building, getValueOfBuilding(building, cityBaseline))
+         }
+     }
+@@ -282,7 +282,7 @@
+     @Readonly
+     private fun getOnetimeUniqueBonuses(building: Building): Float {
+         var value = 0f
+-        if (building.type != BuildingType.Building) {
++        if (building.type == BuildingType.Wonder) {
+             // Buildings generally don't have these uniques, and Wonders generally only one of these, so we can save some time by not checking every building for every unique
+             value -= civInfo.gameInfo.getAliveMajorCivs().sortedByDescending { it.getStatForRanking(RankingType.Technologies) }.indexOf(civInfo)
+             // Wonders are a one-time occurence: value less if someone is going to build them before us anyways

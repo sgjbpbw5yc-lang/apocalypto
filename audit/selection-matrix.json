@@ -1,0 +1,242 @@
+[
+  {
+    "type": "Building",
+    "pop": 1,
+    "above": false,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "Building",
+    "pop": 1,
+    "above": true,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "Building",
+    "pop": 5,
+    "above": false,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "Building",
+    "pop": 5,
+    "above": true,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "Building",
+    "pop": 11,
+    "above": false,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "Building",
+    "pop": 11,
+    "above": true,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "Building",
+    "pop": 12,
+    "above": false,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "Building",
+    "pop": 12,
+    "above": true,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "Building",
+    "pop": 20,
+    "above": false,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "Building",
+    "pop": 20,
+    "above": true,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "National Wonder",
+    "pop": 1,
+    "above": false,
+    "old": true,
+    "current": false,
+    "fixed": true
+  },
+  {
+    "type": "National Wonder",
+    "pop": 1,
+    "above": true,
+    "old": true,
+    "current": false,
+    "fixed": true
+  },
+  {
+    "type": "National Wonder",
+    "pop": 5,
+    "above": false,
+    "old": true,
+    "current": false,
+    "fixed": true
+  },
+  {
+    "type": "National Wonder",
+    "pop": 5,
+    "above": true,
+    "old": true,
+    "current": false,
+    "fixed": true
+  },
+  {
+    "type": "National Wonder",
+    "pop": 11,
+    "above": false,
+    "old": true,
+    "current": false,
+    "fixed": true
+  },
+  {
+    "type": "National Wonder",
+    "pop": 11,
+    "above": true,
+    "old": true,
+    "current": false,
+    "fixed": true
+  },
+  {
+    "type": "National Wonder",
+    "pop": 12,
+    "above": false,
+    "old": true,
+    "current": false,
+    "fixed": true
+  },
+  {
+    "type": "National Wonder",
+    "pop": 12,
+    "above": true,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "National Wonder",
+    "pop": 20,
+    "above": false,
+    "old": true,
+    "current": false,
+    "fixed": true
+  },
+  {
+    "type": "National Wonder",
+    "pop": 20,
+    "above": true,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "Wonder",
+    "pop": 1,
+    "above": false,
+    "old": false,
+    "current": false,
+    "fixed": false
+  },
+  {
+    "type": "Wonder",
+    "pop": 1,
+    "above": true,
+    "old": false,
+    "current": false,
+    "fixed": false
+  },
+  {
+    "type": "Wonder",
+    "pop": 5,
+    "above": false,
+    "old": false,
+    "current": false,
+    "fixed": false
+  },
+  {
+    "type": "Wonder",
+    "pop": 5,
+    "above": true,
+    "old": false,
+    "current": false,
+    "fixed": false
+  },
+  {
+    "type": "Wonder",
+    "pop": 11,
+    "above": false,
+    "old": false,
+    "current": false,
+    "fixed": false
+  },
+  {
+    "type": "Wonder",
+    "pop": 11,
+    "above": true,
+    "old": false,
+    "current": false,
+    "fixed": false
+  },
+  {
+    "type": "Wonder",
+    "pop": 12,
+    "above": false,
+    "old": false,
+    "current": false,
+    "fixed": false
+  },
+  {
+    "type": "Wonder",
+    "pop": 12,
+    "above": true,
+    "old": true,
+    "current": true,
+    "fixed": true
+  },
+  {
+    "type": "Wonder",
+    "pop": 20,
+    "above": false,
+    "old": false,
+    "current": false,
+    "fixed": false
+  },
+  {
+    "type": "Wonder",
+    "pop": 20,
+    "above": true,
+    "old": true,
+    "current": true,
+    "fixed": true
+  }
+]

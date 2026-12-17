@@ -1,0 +1,307 @@
+[
+  {
+    "name": "Search for Survivors",
+    "cost": 30,
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "uniques": [
+      "[+1] population [in all cities]",
+      "Free [Civilian Convoy] appears",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "buildingType": "Building"
+  },
+  {
+    "name": "Electing Leaders",
+    "replaces": "Search for Survivors",
+    "uniqueTo": "The Patriots",
+    "cost": 30,
+    "uniques": [
+      "Free [Great General] appears",
+      "Free [Civilian Convoy] appears",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  },
+  {
+    "name": "Experiment on Survivors",
+    "replaces": "Search for Survivors",
+    "uniqueTo": "Hexlock",
+    "cost": 40,
+    "uniques": [
+      "[+2] population [in capital]",
+      "Free [Field Scientist] appears",
+      "Can only be built <in [Capital] cities>",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  },
+  {
+    "name": "Shake Down Survivors",
+    "cost": 30,
+    "replaces": "Search for Survivors",
+    "uniqueTo": "Deadrock Clan",
+    "uniques": [
+      "[+1 Gold] per [4] population [in this city]",
+      "Provides [4] [Slaves]",
+      "Free [Gangboss] appears",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  },
+  {
+    "name": "Conscript Survivors",
+    "cost": 30,
+    "replaces": "Search for Survivors",
+    "uniqueTo": "Cult of Ignis",
+    "uniques": [
+      "Provides [4] [Slaves]",
+      "[2] free [Warrior] units appear",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  },
+  {
+    "name": "Contract with Survivors",
+    "replaces": "Search for Survivors",
+    "uniqueTo": "The Harbingers",
+    "cost": 30,
+    "uniques": [
+      "Free [Siberian Convoy] appears",
+      "Free [Civilian Convoy] appears",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  },
+  {
+    "name": "Revert Survivors",
+    "replaces": "Search for Survivors",
+    "uniqueTo": "The Caliphate",
+    "cost": 25,
+    "uniques": [
+      "[+50]% Production when constructing [Civilian] units [in this city]",
+      "Provides [4] [Slaves]",
+      "Free [Janissary] appears",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  },
+  {
+    "name": "Rally Survivors",
+    "replaces": "Search for Survivors",
+    "uniqueTo": "The Oathsworn",
+    "cost": 40,
+    "uniques": [
+      "[+1] population [in all cities]",
+      "[+10]% Production when constructing [Land] units [in all cities]",
+      "Free [Armed Settler] appears",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  },
+  {
+    "name": "Subjugate Survivors",
+    "replaces": "Search for Survivors",
+    "uniqueTo": "Crimson Legion",
+    "cost": 30,
+    "uniques": [
+      "[+1] population [in this city]",
+      "[+1 Production] per [4] population [in this city]",
+      "Provides [4] [Slaves]",
+      "Free [Worker] appears",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  },
+  {
+    "name": "Cursed Survivors",
+    "replaces": "Search for Survivors",
+    "uniqueTo": "Proklyatyye",
+    "cost": 20,
+    "uniques": [
+      "[+1 Production] per [4] population [in this city]",
+      "[+25]% Production when constructing [Cursed] units [in this city]",
+      "Free [Likvidator] appears",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  },
+  {
+    "name": "Assimilate Survivors",
+    "replaces": "Search for Survivors",
+    "uniqueTo": "Gestalt",
+    "cost": 30,
+    "uniques": [
+      "[+1] population [in all cities]",
+      "[Great General] is earned [+10]% faster",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  },
+  {
+    "name": "Assign Survivors",
+    "replaces": "Search for Survivors",
+    "uniqueTo": "Nuevo Paraíso",
+    "civilopediaText": [
+      {
+        "text": "The way to govern well is to employ honest men, even if they are our enemies.\n-Simón Bolívar"
+      }
+    ],
+    "cost": 20,
+    "uniques": [
+      "Free [Worker] appears",
+      "[+1 Production] per [4] population [in this city]",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "quote": "The way to govern well is to employ honest men, even if they are our enemies.\n-Simón Bolívar",
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  },
+  {
+    "name": "Search for Arkadians",
+    "replaces": "Search for Survivors",
+    "uniqueTo": "Arkadia",
+    "cost": 35,
+    "uniques": [
+      "[+1] population [in all cities]",
+      "Free [Great Scientist] appears",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  },
+  {
+    "name": "Save Penguins",
+    "cost": 20,
+    "replaces": "Search for Survivors",
+    "uniqueTo": "Pengutopia",
+    "uniques": [
+      "[+1] population [in all cities]",
+      "Free [Civilian Convoy] appears",
+      "Limited to [1] per Civilization",
+      "Unsellable",
+      "Cannot be purchased",
+      "Destroyed when the city is captured",
+      "Only available <for [Major] Civilizations>",
+      "Unavailable <in [Puppeted] cities>"
+    ],
+    "food": 1,
+    "production": 1,
+    "science": 1,
+    "culture": 1,
+    "buildingType": "Building"
+  }
+]
